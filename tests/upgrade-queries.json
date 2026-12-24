@@ -1,0 +1,194 @@
+[
+  {
+    "query": "armor",
+    "term": "Armor"
+  },
+  {
+    "query": "how much protection does this chest piece give me",
+    "term": "Armor"
+  },
+  {
+    "query": "weapon upgrade",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "upgrading armor",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "upgrading my shield",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "can I upgrade my armor at the forge",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "let me improve my shield without replacing it",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "level up the gear I already own",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "how do I make my current sword stronger",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "living armor",
+    "term": "Living equipment"
+  },
+  {
+    "query": "my sword is alive and grows when I feed it",
+    "term": "Living equipment"
+  },
+  {
+    "query": "can my shield be a living thing",
+    "term": "Living equipment"
+  },
+  {
+    "query": "gear rarity",
+    "term": "Item rarity"
+  },
+  {
+    "query": "raise the rarity of this weapon",
+    "term": "Item rarity"
+  },
+  {
+    "query": "is this a common or a legendary sword",
+    "term": "Item rarity"
+  },
+  {
+    "query": "upgrading a shield makes blocking more likely",
+    "term": "Block chance"
+  },
+  {
+    "query": "make it easier for my shield to block more often",
+    "term": "Block chance"
+  },
+  {
+    "query": "what are the odds of blocking a hit",
+    "term": "Block chance"
+  },
+  {
+    "query": "a better shield should raise the chance to stun on block",
+    "term": "Proc chance"
+  },
+  {
+    "query": "increase the stun chance against the attacker",
+    "term": "Proc chance"
+  },
+  {
+    "query": "stun resistance",
+    "term": "Resistance"
+  },
+  {
+    "query": "chance to avoid stun",
+    "term": "Stun avoidance"
+  },
+  {
+    "query": "what are my chances of avoiding stun",
+    "term": "Stun avoidance"
+  },
+  {
+    "query": "when I block a big hit I want to be less likely to get stunned",
+    "term": "Stun avoidance"
+  },
+  {
+    "query": "can the shield keep me from being stunned",
+    "term": "Stun avoidance"
+  },
+  {
+    "query": "parry chance",
+    "term": "Parry chance"
+  },
+  {
+    "query": "chance to parry",
+    "term": "Parry chance"
+  },
+  {
+    "query": "weapons make a parry more likely",
+    "term": "Parry chance"
+  },
+  {
+    "query": "a living weapon should improve my odds of parrying",
+    "term": "Parry chance"
+  },
+  {
+    "query": "a better sword makes a timed parry more likely to succeed",
+    "term": "Parry chance"
+  },
+  {
+    "query": "a bigger window for a timed parry",
+    "term": "Parry window"
+  },
+  {
+    "query": "give me more time to parry with a living sword",
+    "term": "Parry window"
+  },
+  {
+    "query": "make the timing more forgiving when I deflect with my sword",
+    "term": "Parry window"
+  },
+  {
+    "query": "I keep getting hurt but can’t tell I’m injured",
+    "term": "Damage feedback"
+  },
+  {
+    "query": "show an injury cue when I take damage",
+    "term": "Damage feedback"
+  },
+  {
+    "query": "I barely notice when I get hit",
+    "term": "Damage feedback"
+  },
+  {
+    "query": "search my notes before answering",
+    "term": "RAG"
+  },
+  {
+    "query": "use local files to answer my question",
+    "term": "RAG"
+  },
+  {
+    "query": "agentic rag",
+    "term": "Agentic RAG"
+  },
+  {
+    "query": "let the agent decide when to search my notes again",
+    "term": "Agentic RAG"
+  },
+  {
+    "query": "if the first lookup misses try another search with different words",
+    "term": "Agentic RAG"
+  },
+  {
+    "query": "prompt hook before submit",
+    "term": "Prompt submission hook"
+  },
+  {
+    "query": "run a script when I send a prompt",
+    "term": "Prompt submission hook"
+  },
+  {
+    "query": "attach relevant notes before the agent reads my prompt",
+    "term": "Prompt submission hook"
+  },
+  {
+    "query": "can I see the search trace",
+    "term": "Agent trace"
+  },
+  {
+    "query": "show me what the agent recalled",
+    "term": "Agent trace"
+  },
+  {
+    "query": "which notes did the agent find",
+    "term": "Agent trace"
+  },
+  {
+    "query": "show the results of each memory lookup",
+    "term": "Agent trace"
+  }
+]

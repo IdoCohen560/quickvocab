@@ -1689,7 +1689,10 @@
    "item quality",
    "how rare it is",
    "quality tier",
-   "rare items"
+   "rare items",
+   "weapon rarity",
+   "armor rarity",
+   "rarity of this weapon"
   ],
   "area": "gaming",
   "what": "An item's grade, often shown by a color or a label such as common, rare or legendary.",
@@ -1984,7 +1987,11 @@
    "feel my attacks",
    "hit landed",
    "hits lack weight",
-   "show the impact"
+   "show the impact",
+   "injury cue",
+   "injury indicator",
+   "getting hurt",
+   "notice when I get hit"
   ],
   "area": "gaming",
   "what": "Visual, sound or controller cues that tell the player a hit landed and help give it weight.",
@@ -4060,10 +4067,12 @@
    "roll for a stun",
    "half the time",
    "fifty fifty shot",
-   "odds of parrying",
-   "chance of parrying",
    "percent of the time",
-   "times out of ten"
+   "times out of ten",
+   "stun chance",
+   "chance of stunning",
+   "odds of stunning",
+   "chance to stun on block"
   ],
   "area": "gaming",
   "what": "The probability of a special effect triggering when its conditions are met.",
@@ -4083,7 +4092,8 @@
   "term": "Resistance",
   "aka": [
    "elemental resistance",
-   "damage resistance"
+   "damage resistance",
+   "stun resistance"
   ],
   "area": "gaming",
   "what": "A defense that reduces a particular kind of damage or status effect.",
@@ -21319,7 +21329,10 @@
   "aka": [
    "retrieval augmented generation",
    "look up documents before answering",
-   "answer using my files"
+   "answer using my files",
+   "local RAG",
+   "answer from my notes",
+   "search my notes before answering"
   ],
   "area": "ai",
   "what": "Retrieving relevant evidence and including it as context when a model generates an answer.",
@@ -24407,7 +24420,7 @@
    "use my parry",
    "shared parry",
    "share my parry",
-   "chance to parry",
+   "give my friend the chance to parry",
    "borrow my moves",
    "use my special move"
   ],
@@ -24702,7 +24715,14 @@
    "first frames of a block",
    "window to parry",
    "time to knock a hit away",
-   "time to turn aside a blow"
+   "time to turn aside a blow",
+   "timing window for a parry",
+   "more time to deflect",
+   "more forgiving timing",
+   "wider parry window",
+   "window for a timed parry",
+   "time my parry",
+   "easier parry timing"
   ],
   "area": "gaming",
   "what": "The interval in which a defensive input can qualify for a parry.",
@@ -27409,10 +27429,19 @@
   "aka": [
    "agent execution log",
    "tool call history",
-   "tools the assistant called"
+   "tools the assistant called",
+   "retrieval trace",
+   "recall trace",
+   "trace what the agent found",
+   "what the agent recalled",
+   "which notes the agent found",
+   "memory lookup results",
+   "search trace",
+   "RAG trace",
+   "what the hook looked up"
   ],
   "area": "ai",
-  "what": "A record of observable events in an agent run, such as model calls, tool calls and handoffs.",
+  "what": "A record of observable events in an agent run, such as model calls, tool calls and handoffs. A retrieval trace can list the notes a search returned.",
   "say": "Show which tools the assistant called in order and report their outcomes without recording private inputs."
  },
  {
@@ -30607,5 +30636,139 @@
   "area": "gaming",
   "what": "Whether a specific part of an object, such as a boot or shield, is drawn. A game can hide a part while it stays attached.",
   "say": "Keep both legs visible when a hit causes a limp. Hide a leg only when the character actually loses it."
+ },
+ {
+  "term": "Armor",
+  "aka": [
+   "armour",
+   "protective gear",
+   "body armor",
+   "body armour",
+   "armor rating",
+   "armour rating"
+  ],
+  "area": "gaming",
+  "what": "Protective gear a character wears. Armor can also refer to a defensive stat that helps determine how much damage a hit deals.",
+  "say": "Show the armor rating of the chest piece and how much protection it adds when equipped."
+ },
+ {
+  "term": "Equipment upgrade",
+  "aka": [
+   "gear upgrade",
+   "item upgrade",
+   "armor upgrade",
+   "armour upgrade",
+   "shield upgrade",
+   "weapon upgrade",
+   "upgrade my gear",
+   "upgrade my armor",
+   "upgrade my shield",
+   "upgrade my weapon",
+   "improve my shield",
+   "level up equipment",
+   "level up gear",
+   "level up the gear",
+   "improve my armor",
+   "upgrading armor",
+   "upgrading my gear",
+   "upgrading my shield",
+   "improving my armor",
+   "raise the item level"
+  ],
+  "area": "gaming",
+  "what": "An improvement to a piece of gear the player already owns. It can raise a stat or unlock a new effect.",
+  "say": "Show how much stronger my current sword will be after I upgrade it at the forge."
+ },
+ {
+  "term": "Living equipment",
+  "aka": [
+   "living gear",
+   "living armor",
+   "living armour",
+   "living weapon",
+   "living weapons",
+   "living shield",
+   "living sword",
+   "armor that is alive",
+   "weapon that is alive"
+  ],
+  "area": "gaming",
+  "what": "A weapon, shield or piece of armor that is alive in the game world. It might grow, heal or respond to its wearer.",
+  "say": "Let the living shield grow a thicker shell as I feed it."
+ },
+ {
+  "term": "Block chance",
+  "aka": [
+   "chance to block",
+   "blocking chance",
+   "block odds",
+   "odds of blocking",
+   "chance of blocking",
+   "block more often",
+   "blocking more likely",
+   "more likely to block"
+  ],
+  "area": "gaming",
+  "what": "The probability that a character blocks an eligible hit. A separate rule sets how much damage a successful block stops.",
+  "say": "Raise the chance to block when I upgrade my shield. Leave the amount of damage stopped per block unchanged."
+ },
+ {
+  "term": "Parry chance",
+  "aka": [
+   "chance to parry",
+   "odds of parrying",
+   "chance of parrying",
+   "parry odds",
+   "parry probability",
+   "parry more often",
+   "parry more likely",
+   "more likely to parry"
+  ],
+  "area": "gaming",
+  "what": "In games that roll for a parry, the probability of turning aside an eligible strike. Some games check the timing of a button press first.",
+  "say": "Let better weapons raise my parry chance while keeping the timing window the same."
+ },
+ {
+  "term": "Stun avoidance",
+  "aka": [
+   "chance to avoid stun",
+   "chance to avoid being stunned",
+   "chance of avoiding stun",
+   "avoid a stun",
+   "less likely to be stunned",
+   "less likely to get stunned",
+   "resist a stun"
+  ],
+  "area": "gaming",
+  "what": "The probability of preventing a stun entirely. A separate rule controls the duration of a stun that gets through.",
+  "say": "Give the shield a chance to prevent me from being stunned when I block a heavy hit."
+ },
+ {
+  "term": "Agentic RAG",
+  "aka": [
+   "agentic retrieval augmented generation",
+   "agentic retrieval",
+   "agent decides what to search",
+   "search again with different words",
+   "try another search"
+  ],
+  "area": "ai",
+  "what": "Retrieval-augmented generation in which the agent decides when and how to search. It can check a result, change the query and look again before answering.",
+  "say": "Search my local notes for the order number. If that misses, try the invoice number and cite the matching note."
+ },
+ {
+  "term": "Prompt submission hook",
+  "aka": [
+   "prompt hook",
+   "UserPromptSubmit",
+   "beforeSubmitPrompt",
+   "before the agent reads my prompt",
+   "before I submit a prompt",
+   "when I send a prompt",
+   "run on every prompt"
+  ],
+  "area": "ai",
+  "what": "Code that runs when the user submits a prompt, before the agent processes it. It can add context such as relevant notes.",
+  "say": "Run a local search when I send a prompt and attach the matching notes. Keep the original wording intact."
  }
 ]

@@ -5,9 +5,10 @@
 - Added component visibility and 22 searches for missing character parts, limping, stun timers and controller feedback.
 
 - Improved searches for short questions about game controls, web development, backend services and machine learning. Both platforms use the same tie-breaking rules.
-- Expanded the offline glossary to 2,651 terms across 23 areas, with 9,410 aliases. Added guides for combat, audio, shop controls, design, frontend and backend development, AI and machine learning, and other everyday requests.
-- Improved exact-name, phrase and plain-language matching on Windows and macOS. Added 2,929 example questions with expected results.
+- Expanded the offline glossary to 2,659 terms across 23 areas, with 9,509 aliases. Added guides for combat, audio, shop controls, design, frontend and backend development, AI and machine learning, and other everyday requests.
+- Improved exact-name, phrase and plain-language matching on Windows and macOS. Added 2,977 example questions with expected results.
 - Added plain-language questions about timed parries, held guards, temporary limps, navigating a town and keeping a party in view.
+- Added 48 questions about gear upgrades, defensive odds, visible injuries and agents looking up notes.
 - Added local JSON lookup for scripts and agents. The lookup command exits before launching the overlay.
 - Improved recognition of longer technical names under the pointer on Mac.
 
