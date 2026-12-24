@@ -1,0 +1,334 @@
+[
+  {
+    "query": "What are the bright ripples underwater called?",
+    "term": "Caustics"
+  },
+  {
+    "query": "Make the sunlight dance on the bottom of the pool",
+    "term": "Caustics"
+  },
+  {
+    "query": "Can the water cast shifting lines of light across the steps?",
+    "term": "Caustics"
+  },
+  {
+    "query": "Add moving sunlight on the seabed as the waves roll past",
+    "term": "Caustics"
+  },
+  {
+    "query": "What makes patterns of light through glass appear on the table?",
+    "term": "Caustics"
+  },
+  {
+    "query": "Let the ripples on the pool floor follow the waves",
+    "term": "Caustics"
+  },
+  {
+    "query": "What is HZB?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "Why does building HZB take longer in this view?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "How does Hi-Z check if the tower is hidden?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "Which depth pyramid level tests a large box?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "Does the renderer use smaller versions of scene depth to test visibility?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "Can I inspect the scene depth mips in the capture?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "How expensive is the HZB pass on the GPU?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "Does the GPU visibility test use the whole statue or its bounds?",
+    "term": "Occlusion query"
+  },
+  {
+    "query": "Why are there so many occlusion queries when I open the door?",
+    "term": "Occlusion query"
+  },
+  {
+    "query": "Count visible samples before drawing the mesh behind the wall",
+    "term": "Occlusion query"
+  },
+  {
+    "query": "Which GPU test checks how much of a box is visible?",
+    "term": "Occlusion query"
+  },
+  {
+    "query": "Can a visibility query tell if the crate is hidden?",
+    "term": "Occlusion query"
+  },
+  {
+    "query": "Does the bounding box visibility test save any drawing?",
+    "term": "Occlusion query"
+  },
+  {
+    "query": "Why is occlusion query wait high on the render thread?",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "The frame stalls waiting for visibility results after a turn",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "Why do we wait for a GPU query before drawing again?",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "How many milliseconds is the renderer waiting for occlusion queries?",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "Does the render query wait mean the test itself is expensive?",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "The CPU lost 4 ms waiting for query results from the GPU",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "What does query wait mean in the rendering profile?",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "Has the GPU reached the fence yet?",
+    "term": "GPU fence"
+  },
+  {
+    "query": "Why is the graphics queue waiting for a fence signal?",
+    "term": "GPU fence"
+  },
+  {
+    "query": "Mark when the GPU finishes writing this buffer so I can reuse it",
+    "term": "GPU fence"
+  },
+  {
+    "query": "Can a GPU fence wait stall the whole frame?",
+    "term": "GPU fence"
+  },
+  {
+    "query": "What tells another queue that graphics work has finished?",
+    "term": "GPU fence"
+  },
+  {
+    "query": "Which technique uses previous frames to upscale the picture?",
+    "term": "Temporal upscaling"
+  },
+  {
+    "query": "How does a temporal upscaler restore details on a moving car?",
+    "term": "Temporal upscaling"
+  },
+  {
+    "query": "Compare temporal upsampling with a resize of a single frame",
+    "term": "Temporal upscaling"
+  },
+  {
+    "query": "Can the renderer rebuild detail from earlier frames at a lower resolution?",
+    "term": "Temporal upscaling"
+  },
+  {
+    "query": "What is it called when a game combines several frames to make a bigger image?",
+    "term": "Temporal upscaling"
+  },
+  {
+    "query": "What is TSR?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "Why does TSR cost more after I raise the quality setting?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "Where is the Unreal temporal upscaler in the GPU profile?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "How long does TSR history take to build after a camera cut?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "Which Unreal Engine setting reconstructs a detailed image from several frames?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "Show me the cost of the TSR pass in milliseconds",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "Can I compare TSR quality levels at a fixed render scale?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "What do the arrows showing pixel movement between frames mean?",
+    "term": "Motion vectors"
+  },
+  {
+    "query": "Show which way the pixels on the moving platform travel",
+    "term": "Motion vectors"
+  },
+  {
+    "query": "Does the velocity buffer include the animated flag?",
+    "term": "Motion vectors"
+  },
+  {
+    "query": "The motion vector pass missed a moving wheel",
+    "term": "Motion vectors"
+  },
+  {
+    "query": "Where can I check screen space velocity on a rotating blade?",
+    "term": "Motion vectors"
+  },
+  {
+    "query": "Move the hand contact target with the winch handle",
+    "term": "IK target"
+  },
+  {
+    "query": "Where should the wrist target sit on this grip?",
+    "term": "IK target"
+  },
+  {
+    "query": "Can the effector location follow a moving socket?",
+    "term": "IK target"
+  },
+  {
+    "query": "Move the foot placement target up as the deck rises",
+    "term": "IK target"
+  },
+  {
+    "query": "Which point tells the hand where to reach?",
+    "term": "IK target"
+  },
+  {
+    "query": "Bend the arm to reach the lever without moving the shoulder",
+    "term": "Inverse kinematics"
+  },
+  {
+    "query": "Solve the leg joints to plant the feet on uneven ground",
+    "term": "Inverse kinematics"
+  },
+  {
+    "query": "How do I keep both hands on the wheel as it turns?",
+    "term": "Inverse kinematics"
+  },
+  {
+    "query": "What is the mesh budget for each statue?",
+    "term": "Triangle count"
+  },
+  {
+    "query": "How many triangles are on screen when all three gates open?",
+    "term": "Triangle count"
+  },
+  {
+    "query": "Check the triangles in the scene including repeated props",
+    "term": "Triangle count"
+  },
+  {
+    "query": "Where do I change screen percentage in the renderer?",
+    "term": "Resolution scaling"
+  },
+  {
+    "query": "Render at half resolution and leave the text at full size",
+    "term": "Resolution scaling"
+  },
+  {
+    "query": "Set the render percentage to 75 for this test",
+    "term": "Resolution scaling"
+  },
+  {
+    "query": "Change the render scale automatically to keep a steady frame time",
+    "term": "Dynamic resolution"
+  },
+  {
+    "query": "Skip objects behind a wall until the door opens",
+    "term": "Occlusion culling"
+  },
+  {
+    "query": "Can we skip objects outside the camera view?",
+    "term": "Frustum culling"
+  },
+  {
+    "query": "Where can I see the per pixel depth for this frame?",
+    "term": "Depth buffer"
+  },
+  {
+    "query": "Why did render thread time spike when I added many props?",
+    "term": "Render thread"
+  },
+  {
+    "query": "My database query waits for a lock held by another transaction",
+    "term": "Lock contention"
+  },
+  {
+    "query": "Does temporal anti aliasing smooth jagged edges across frames?",
+    "term": "Temporal AA"
+  },
+  {
+    "query": "Why do moving railings leave a trailing image after the camera turns?",
+    "term": "Ghosting"
+  },
+  {
+    "query": "Measure the GPU to CPU copy when I read pixels from the frame",
+    "term": "GPU readback"
+  },
+  {
+    "query": "Why does the submerged half of the straw look bent?",
+    "term": "Refraction"
+  },
+  {
+    "query": "Show sunbeams breaking through the roof",
+    "term": "Light shafts"
+  },
+  {
+    "query": "Which visibility method does r.HZBOcclusion control in Unreal?",
+    "term": "Hierarchical Z-buffer"
+  },
+  {
+    "query": "What does stat tsr measure?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "What does r.TSR.History.ScreenPercentage affect in Unreal?",
+    "term": "Temporal Super Resolution"
+  },
+  {
+    "query": "Does r.ScreenPercentage lower the resolution used to draw the scene?",
+    "term": "Resolution scaling"
+  },
+  {
+    "query": "Show which way the pixels on the moving platform travel",
+    "term": "Moving platform"
+  },
+  {
+    "query": "The GPU profile says query wait for 6 ms. What was the thread waiting for?",
+    "term": "GPU query wait"
+  },
+  {
+    "query": "Which optimization avoids drawing hidden objects behind solid walls?",
+    "term": "Occlusion culling"
+  },
+  {
+    "query": "Why is the database update waiting on a row lock?",
+    "term": "Row lock"
+  },
+  {
+    "query": "Why did waiting for a graphics fence cause a hitch?",
+    "term": "GPU fence"
+  },
+  {
+    "query": "Which buffer lets the GPU decide what surface is in front?",
+    "term": "Depth buffer"
+  }
+]

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added 9 rendering and animation terms and 83 lookup checks for visibility tests, GPU waits, upscaling, moving light and limb placement. Both desktop apps recognize HZB and TSR inside questions. The glossary now has 2,700 terms and 10,025 aliases.
+
 - Added 20 terms and 110 lookup checks for queued moves, shared pauses, docking, townspeople, map symbols, web controls, message delivery and machine learning. The glossary now has 2,691 terms and 9,918 aliases.
 - Added 12 terms and 128 lookup questions about escorts, party controls, moving platforms, canceled touches, reward retries and evidence for AI answers.
 - Added component visibility and 22 searches for missing character parts, limping, stun timers and controller feedback.

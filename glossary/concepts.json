@@ -5558,7 +5558,12 @@
   "term": "Triangle count",
   "aka": [
    "polycount",
-   "triangle budget"
+   "triangle budget",
+   "mesh budget",
+   "triangles on screen",
+   "triangles in the scene",
+   "triangles per mesh",
+   "how many triangles"
   ],
   "area": "gaming",
   "what": "How many triangles make up a model after its faces are split for rendering.",
@@ -5896,7 +5901,12 @@
   "term": "Inverse kinematics",
   "aka": [
    "IK",
-   "IK solver"
+   "IK solver",
+   "solve the arm",
+   "bend the arm to reach",
+   "plant the feet on uneven ground",
+   "solve the leg joints",
+   "keep both hands on the wheel"
   ],
   "area": "gaming",
   "what": "Solving joint angles so a hand, foot or other endpoint reaches a chosen target.",
@@ -6550,11 +6560,15 @@
   "term": "Refraction",
   "aka": [
    "light bending",
-   "glass distortion"
+   "glass distortion",
+   "straw looks bent",
+   "bent straw",
+   "bends at the water line",
+   "bent under water"
   ],
   "area": "gaming",
   "what": "Light changes direction as it passes between materials.",
-  "say": "Distort the rocks seen through rippling water using refraction."
+  "say": "Check the glass on the table. Make the submerged half of a straw look bent at the water line."
  },
  {
   "term": "Texture tiling",
@@ -7140,7 +7154,8 @@
   "term": "Temporal AA",
   "aka": [
    "TAA",
-   "temporal anti aliasing"
+   "temporal anti aliasing",
+   "smooth jagged edges across frames"
   ],
   "area": "gaming",
   "what": "Smoothing an image by combining information from the current and previous frames.",
@@ -7214,21 +7229,29 @@
   "term": "Resolution scaling",
   "aka": [
    "render scale",
-   "internal resolution"
+   "internal resolution",
+   "r.ScreenPercentage",
+   "screen percentage",
+   "render percentage",
+   "percentage of display resolution",
+   "render at half resolution"
   ],
   "area": "gaming",
   "what": "Rendering the game at a different pixel count from the final display.",
-  "say": "Lower the internal resolution while keeping the HUD at full size."
+  "say": "Lower the scene resolution with r.ScreenPercentage in Unreal. Check that the HUD stays at full size."
  },
  {
   "term": "Dynamic resolution",
   "aka": [
    "dynamic render scale",
-   "dynamic resolution scaling"
+   "dynamic resolution scaling",
+   "adjust resolution automatically",
+   "automatic render scale",
+   "adjust render resolution to maintain frame rate"
   ],
   "area": "gaming",
   "what": "Automatically changing render resolution to keep frame times near a target.",
-  "say": "Reduce resolution during heavy effects and restore it when the scene gets simpler."
+  "say": "Change the render scale automatically to keep frame time steady during heavy effects. Restore full detail when the scene gets simpler."
  },
  {
   "term": "Upscaling",
@@ -9569,7 +9592,8 @@
  {
   "term": "Render thread",
   "aka": [
-   "rendering thread"
+   "rendering thread",
+   "render thread time"
   ],
   "area": "gaming",
   "what": "A thread that prepares rendering work for the graphics system.",
@@ -9629,7 +9653,9 @@
   "term": "Frustum culling",
   "aka": [
    "view culling",
-   "offscreen culling"
+   "offscreen culling",
+   "skip objects outside the camera",
+   "outside the view frustum"
   ],
   "area": "gaming",
   "what": "Skipping geometry outside the camera's visible volume.",
@@ -9640,7 +9666,10 @@
   "aka": [
    "hidden object culling",
    "objects hidden behind walls",
-   "skip drawing hidden objects"
+   "skip drawing hidden objects",
+   "avoid drawing hidden objects",
+   "skip objects behind a wall",
+   "cull hidden geometry"
   ],
   "area": "gaming",
   "what": "Skipping objects hidden from view by other geometry.",
@@ -9781,7 +9810,10 @@
   "term": "Depth buffer",
   "aka": [
    "Z buffer",
-   "depth test buffer"
+   "depth test buffer",
+   "scene depth image",
+   "per pixel depth",
+   "depth buffer view"
   ],
   "area": "gaming",
   "what": "Stored depth values the renderer uses to decide which surfaces are in front.",
@@ -19554,7 +19586,10 @@
    "waiting on a lock",
    "same database row",
    "competing for a lock",
-   "waiting on a single lock"
+   "waiting on a single lock",
+   "wait for the row lock",
+   "query blocked by a lock",
+   "lock held by another transaction"
   ],
   "area": "performance",
   "what": "A slowdown when several threads compete for access to the same locked resource.",
@@ -31435,5 +31470,149 @@
   "area": "ai",
   "what": "A form of imitation learning that trains a model to predict the demonstrator’s action from the observed situation, using paired observations and actions.",
   "say": "Pair each recorded view of the berth with the human steering input. Train the bot on those pairs and test how it recovers when it drifts off course."
+ },
+ {
+  "term": "Caustics",
+  "aka": [
+   "water caustics",
+   "light ripples on the pool floor",
+   "dancing light under water",
+   "shifting lines of light",
+   "moving sunlight on the seabed",
+   "patterns of light through glass",
+   "bright ripples underwater"
+  ],
+  "area": "gaming",
+  "what": "Bright patterns where a surface focuses light by bending or reflecting it. Ripples on water can draw moving lines of sunlight on the bottom of a pool.",
+  "say": "Let the sunlight ripple across the submerged steps as waves pass overhead. Keep the dry stone still."
+ },
+ {
+  "term": "Hierarchical Z-buffer",
+  "aka": [
+   "HZB",
+   "Hi-Z",
+   "depth pyramid",
+   "hierarchical depth buffer",
+   "depth mip chain",
+   "scene depth mips",
+   "coarser depth levels",
+   "r.HZBOcclusion",
+   "HZB occlusion",
+   "building HZB",
+   "HZB pass",
+   "smaller versions of scene depth"
+  ],
+  "area": "gaming",
+  "what": "A stack of progressively smaller depth images. A renderer can test visibility using a coarse level when a large area is hidden.",
+  "say": "Use the r.HZBOcclusion control in Unreal to compare visibility as I turn. Check the depth pyramid where the tower appears late."
+ },
+ {
+  "term": "Occlusion query",
+  "aka": [
+   "hardware occlusion query",
+   "visibility query",
+   "occlusion queries",
+   "count visible samples",
+   "GPU visibility test",
+   "bounding box visibility test",
+   "test the bounds against depth"
+  ],
+  "area": "gaming",
+  "what": "A GPU check of whether any part of a shape passes the depth test, sometimes including a count of the samples that pass. A renderer can test a simple box before drawing the object it surrounds.",
+  "say": "Count the visibility tests issued as I enter the hall. Check whether testing the small props saves any work."
+ },
+ {
+  "term": "GPU query wait",
+  "aka": [
+   "occlusion query wait",
+   "GPU query stall",
+   "waiting for GPU query results",
+   "waiting for occlusion queries",
+   "waiting for visibility results",
+   "render query wait",
+   "wait for a GPU query",
+   "waiting for a render query"
+  ],
+  "area": "gaming",
+  "what": "Time spent waiting for a graphics query to finish. A rendering profile can show a long wait even when the GPU spends little time running the test.",
+  "say": "Measure how many milliseconds the render thread waits for visibility results as I turn a corner. Compare the delay with the GPU time for the test."
+ },
+ {
+  "term": "GPU fence",
+  "aka": [
+   "graphics fence",
+   "GPU fence wait",
+   "fence signal",
+   "queue fence",
+   "GPU completion marker",
+   "graphics queue synchronization",
+   "GPU completion signal"
+  ],
+  "area": "gaming",
+  "what": "A marker that tells a CPU thread or another queue when the GPU has passed a particular point in its work.",
+  "say": "Check the fence before I reuse the buffer. Confirm that the GPU has finished writing to it."
+ },
+ {
+  "term": "Temporal upscaling",
+  "aka": [
+   "temporal upscaler",
+   "temporal upsampling",
+   "upscale across frames",
+   "rebuild detail from earlier frames",
+   "uses previous frames to upscale",
+   "combine frames for a bigger image"
+  ],
+  "area": "gaming",
+  "what": "Producing a larger image by combining several frames. The renderer lines up detail from earlier frames with the current view.",
+  "say": "Compare the thin wires in motion with and without temporal upscaling at the same internal resolution."
+ },
+ {
+  "term": "Temporal Super Resolution",
+  "aka": [
+   "TSR",
+   "Unreal TSR",
+   "TSR quality",
+   "TSR history",
+   "TSR pass",
+   "stat tsr",
+   "r.TSR.History.ScreenPercentage",
+   "Unreal temporal upscaler",
+   "Unreal temporal upscaling",
+   "TSR feed"
+  ],
+  "area": "gaming",
+  "what": "A temporal upscaler built into Unreal Engine. It combines samples from several frames so a scene can be drawn at a lower resolution than the final image.",
+  "say": "Hold the render scale fixed and compare TSR quality levels. Track the GPU cost and how long the railings take to sharpen after a turn."
+ },
+ {
+  "term": "Motion vectors",
+  "aka": [
+   "motion vector",
+   "velocity buffer",
+   "screen space velocity",
+   "per pixel velocity",
+   "pixel motion arrows",
+   "pixel movement between frames",
+   "motion vector pass"
+  ],
+  "area": "gaming",
+  "what": "Values describing how far and in which direction visible points travel across the screen between frames. A debug view can draw them as arrows.",
+  "say": "Show the arrows for pixels on a rising platform. Check whether they follow the movement of its surface."
+ },
+ {
+  "term": "IK target",
+  "aka": [
+   "effector location",
+   "end effector target",
+   "hand contact target",
+   "foot placement target",
+   "IK goal",
+   "hand contact point",
+   "wrist target",
+   "foot IK target"
+  ],
+  "area": "gaming",
+  "what": "The point a limb should reach when inverse kinematics poses it. A hand target can move with a handle while the elbow bends to follow.",
+  "say": "Attach the hand target to the moving handle. Check both ends of its travel for gaps between the fingers and the grip."
  }
 ]

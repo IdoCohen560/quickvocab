@@ -44,7 +44,7 @@ private let stop: Set<String> = [
 ]
 private let short: Set<String> = [
     "hit", "lag", "aim", "map", "api", "hud", "fps", "bar", "bot", "mob", "npc", "sql", "url",
-    "css", "dom", "ram", "vfx", "sfx", "dpi", "hdr", "rgb", "gpu", "cpu", "art", "ink", "key",
+    "css", "dom", "ram", "vfx", "sfx", "dpi", "hdr", "rgb", "hzb", "tsr", "gpu", "cpu", "art", "ink", "key",
     "tap", "pad", "ui", "hp", "mp", "xp", "aoe", "ttk", "dot", "dps", "run", "rig", "web", "bug", "app"
 ]
 
