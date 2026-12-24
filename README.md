@@ -79,9 +79,30 @@ Browse the examples and sources for [games](docs/game-vocabulary.md), [character
 
 If a result misses the point, add the phrasing to the matching concept and add a question under [tests](tests). See the [agent guide](skills/quickvocab/SKILL.md) for local text lookup.
 
+## Optional prompt hook
+
+Describe a problem in your own words. The hook gives the agent a short set of rewrite rules and relevant vocabulary. The agent can restate a request before working on it.
+
+> **You** The page jumps around when it loads. Fix it.
+>
+> **Prompt** Fix the layout shift on the current page and check that its content stays in place during loading.
+
+Use Python 3.10 or newer with SQLite FTS5. Run these commands from the checkout. On Windows, substitute `py -3` for `python3`.
+
+| Task | Command |
+|---|---|
+| Connect just Codex | `python3 hooks/install.py --tool codex` |
+| Add Markdown notes for one project | `python3 hooks/install.py --tool codex --project "/path/to/app" --notes "/path/to/app/docs"` |
+| Look up a previous decision | `python3 hooks/recall.py search "loading the orders page" --project "/path/to/app"` |
+| Check the last five lookups | `python3 hooks/recall.py trace 5 --project "/path/to/app"` |
+| Disconnect Codex | `python3 hooks/install.py --tool codex --remove` |
+
+Restart an open client. In [Codex](https://developers.openai.com/codex/hooks/), review and trust the command in `/hooks`. [Setup details](hooks/README.md) cover Claude Code, Cursor, Antigravity, custom vocabulary, local traces and troubleshooting.
+
 ## 🔒 Privacy
 
-- No network calls, and nothing is saved.
+- The app makes no network calls and saves nothing.
+- The optional hook runs locally. It sends the agent rewrite rules, matched vocabulary and references to notes you select. Your AI provider can see this context. Search indexes and lookup history stay on your computer. [See exactly what is stored](hooks/README.md#local-data).
 - Interface parts are read from the operating system's accessibility tree, not from pictures of your screen.
 - **Optional, Mac only:** games, terminals and canvas drawings have no accessibility tree. If you choose **Read words in games and terminals** and allow Screen Recording, it captures a small area around your pointer, reads the words on your Mac with Apple's Vision, and discards it.
 

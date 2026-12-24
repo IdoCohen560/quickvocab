@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added an optional prompt hook with project-specific note search, vocabulary matches and local lookup history.
 - Added component visibility and 22 searches for missing character parts, limping, stun timers and controller feedback.
 
 - Improved searches for short questions about game controls, web development, backend services and machine learning. Both platforms use the same tie-breaking rules.
