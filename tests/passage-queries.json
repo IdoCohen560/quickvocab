@@ -1,0 +1,514 @@
+[
+  {
+    "query": "Protect the cart until it reaches the other side of the bridge",
+    "term": "Escort quest"
+  },
+  {
+    "query": "Can I walk the rescued villager back to safety?",
+    "term": "Escort quest"
+  },
+  {
+    "query": "Keep the captive alive all the way to the ferry",
+    "term": "Escort quest"
+  },
+  {
+    "query": "Guard the caravan on its way to the next town",
+    "term": "Escort quest"
+  },
+  {
+    "query": "Make me hold the button until the gate opens",
+    "term": "Hold interaction"
+  },
+  {
+    "query": "I let go halfway through opening the chest and the progress bar kept filling",
+    "term": "Hold interaction"
+  },
+  {
+    "query": "Can we hold to interact with the winch instead of tapping it?",
+    "term": "Hold interaction"
+  },
+  {
+    "query": "How do I make opening a door require a held button?",
+    "term": "Hold interaction"
+  },
+  {
+    "query": "How many seconds do I have to hold the rescue button?",
+    "term": "Hold duration"
+  },
+  {
+    "query": "Stop the healing beam when I let go of the trigger",
+    "term": "Channeling"
+  },
+  {
+    "query": "Getting stunned should interrupt the spell I'm maintaining",
+    "term": "Channeling"
+  },
+  {
+    "query": "Could I tap once instead of holding the button the whole time?",
+    "term": "Single-press alternative"
+  },
+  {
+    "query": "Can I reel in the rope to lift the gate?",
+    "term": "Winch"
+  },
+  {
+    "query": "What do you call the drum that winds up the cable?",
+    "term": "Winch"
+  },
+  {
+    "query": "Turn the crank to pull the ferry closer",
+    "term": "Winch"
+  },
+  {
+    "query": "Shorten the cable as the crank turns to raise the bridge",
+    "term": "Winch"
+  },
+  {
+    "query": "Walk up the gangplank and get on the boat",
+    "term": "Boarding"
+  },
+  {
+    "query": "Can the whole crew board the ferry at once?",
+    "term": "Boarding"
+  },
+  {
+    "query": "Wait until every passenger is aboard before setting sail",
+    "term": "Boarding"
+  },
+  {
+    "query": "Teach new players the controls in the first few minutes",
+    "term": "Game onboarding"
+  },
+  {
+    "query": "The first time someone plays teach them how to jump",
+    "term": "Game onboarding"
+  },
+  {
+    "query": "Show everything the whole party is carrying in one list",
+    "term": "Party inventory"
+  },
+  {
+    "query": "Can I check which teammate has the key without opening every bag?",
+    "term": "Party inventory"
+  },
+  {
+    "query": "Where can I see everyone's gear side by side?",
+    "term": "Party inventory"
+  },
+  {
+    "query": "Which items are all the party members carrying?",
+    "term": "Party inventory"
+  },
+  {
+    "query": "Keep our bags separate when we play together",
+    "term": "Personal inventory"
+  },
+  {
+    "query": "Each player should have their own backpack",
+    "term": "Personal inventory"
+  },
+  {
+    "query": "Can both characters leave gear in the same chest?",
+    "term": "Shared stash"
+  },
+  {
+    "query": "Where is the shared storage chest we can both put things in?",
+    "term": "Shared stash"
+  },
+  {
+    "query": "If I take the drop it should disappear for everyone else",
+    "term": "Shared loot"
+  },
+  {
+    "query": "Can I pass the controller around to play on one console?",
+    "term": "Hotseat multiplayer"
+  },
+  {
+    "query": "Take turns on the same computer after each round",
+    "term": "Hotseat multiplayer"
+  },
+  {
+    "query": "Pass the controller to the next player when my turn ends",
+    "term": "Hotseat multiplayer"
+  },
+  {
+    "query": "Pass one controller around the room between turns",
+    "term": "Hotseat multiplayer"
+  },
+  {
+    "query": "Can two of us play together on the couch with two controllers?",
+    "term": "Couch co-op"
+  },
+  {
+    "query": "Let a friend join my game while I'm already playing",
+    "term": "Drop-in co-op"
+  },
+  {
+    "query": "Player two should be able to jump in without restarting the level",
+    "term": "Drop-in co-op"
+  },
+  {
+    "query": "I got disconnected and want to return to the same match",
+    "term": "Rejoin"
+  },
+  {
+    "query": "Show the doors we already opened to a player who joins late",
+    "term": "Late join synchronization"
+  },
+  {
+    "query": "Remember I already rescued the scout after I restart the game",
+    "term": "Story flag"
+  },
+  {
+    "query": "The rescue quest resets every time I reload my save",
+    "term": "Story flag"
+  },
+  {
+    "query": "Only ask me to free the captive once in this save slot",
+    "term": "Story flag"
+  },
+  {
+    "query": "Remember which prisoners I freed after loading the game",
+    "term": "Story flag"
+  },
+  {
+    "query": "Does rescuing the villager count for everyone in my party?",
+    "term": "Shared quest progress"
+  },
+  {
+    "query": "Keep the unlocked tools between runs even if I die",
+    "term": "Metaprogression"
+  },
+  {
+    "query": "The ferry should start slowly and slow down again before it docks",
+    "term": "Easing"
+  },
+  {
+    "query": "Ease the gate to a stop instead of snapping shut",
+    "term": "Easing"
+  },
+  {
+    "query": "Which CSS property controls how the panel speeds up and slows down?",
+    "term": "Timing function"
+  },
+  {
+    "query": "Carry the player along when the lift moves",
+    "term": "Moving platform"
+  },
+  {
+    "query": "Why does the moving ramp slide out from under me?",
+    "term": "Moving platform"
+  },
+  {
+    "query": "I should move with the elevator while standing still",
+    "term": "Moving platform"
+  },
+  {
+    "query": "His feet skate across the deck when the ferry moves",
+    "term": "Foot sliding"
+  },
+  {
+    "query": "My boots slide down the moving slope during the walk animation",
+    "term": "Foot sliding"
+  },
+  {
+    "query": "The character's shoes are skating on the ramp",
+    "term": "Foot sliding"
+  },
+  {
+    "query": "Keep the planted foot on the same plank until the next step",
+    "term": "Foot locking"
+  },
+  {
+    "query": "Angle the soles to match the slope under each foot",
+    "term": "Foot IK"
+  },
+  {
+    "query": "Match both feet to uneven stairs",
+    "term": "Foot IK"
+  },
+  {
+    "query": "I want a warning before the hit",
+    "term": "Attack telegraph"
+  },
+  {
+    "query": "Give me a cue before the enemy swings",
+    "term": "Attack telegraph"
+  },
+  {
+    "query": "Can I tell the boss is about to hit me before the blade moves?",
+    "term": "Attack telegraph"
+  },
+  {
+    "query": "A signal that the enemy is winding up a strike",
+    "term": "Attack telegraph"
+  },
+  {
+    "query": "Let me feel the hit when a sword connects",
+    "term": "Damage feedback"
+  },
+  {
+    "query": "Play the warning sound at a specific frame of the attack animation",
+    "term": "Animation event"
+  },
+  {
+    "query": "Both attack sounds play over each other and I only want one at a time",
+    "term": "Sound concurrency"
+  },
+  {
+    "query": "Fire once when a player enters the rescue zone",
+    "term": "Overlap event"
+  },
+  {
+    "query": "Stop the prompt when I step out of the trigger",
+    "term": "Overlap event"
+  },
+  {
+    "query": "Notify me when two colliders stop overlapping",
+    "term": "Overlap event"
+  },
+  {
+    "query": "Which enemies are inside the blast radius right now?",
+    "term": "Overlap query"
+  },
+  {
+    "query": "Find everyone inside the blast area before dealing damage",
+    "term": "Overlap query"
+  },
+  {
+    "query": "Put an invisible zone around the dock to detect players",
+    "term": "Trigger volume"
+  },
+  {
+    "query": "Show status with an icon as well as color",
+    "term": "Color independence"
+  },
+  {
+    "query": "I can't tell the buttons apart without the red and green",
+    "term": "Color independence"
+  },
+  {
+    "query": "Could we add a non-color cue to the error field?",
+    "term": "Color independence"
+  },
+  {
+    "query": "Use shapes too so color isn't the only way to tell the teams apart",
+    "term": "Color independence"
+  },
+  {
+    "query": "Have the screen reader announce updates as the party list changes",
+    "term": "Live region"
+  },
+  {
+    "query": "Tell me the rescue was saved without moving keyboard focus",
+    "term": "Status message"
+  },
+  {
+    "query": "Cancel the web button hold when the browser starts scrolling",
+    "term": "pointercancel event"
+  },
+  {
+    "query": "My touch gets interrupted and pointerup never arrives",
+    "term": "pointercancel event"
+  },
+  {
+    "query": "Handle a cancelled touch when scrolling takes over",
+    "term": "pointercancel event"
+  },
+  {
+    "query": "Let me slide my finger off the button to cancel the purchase",
+    "term": "Pointer cancellation"
+  },
+  {
+    "query": "Keep tracking the drag after the pointer leaves the slider",
+    "term": "Pointer capture"
+  },
+  {
+    "query": "Keep receiving pointer events outside the drag handle",
+    "term": "Pointer capture"
+  },
+  {
+    "query": "After I reconnect the server should grant the reward once for both retries",
+    "term": "Idempotent"
+  },
+  {
+    "query": "Retry the reward claim after reconnect without giving me the prize twice",
+    "term": "Idempotent"
+  },
+  {
+    "query": "The server should only grant the reward once even if I claim it twice",
+    "term": "Idempotent"
+  },
+  {
+    "query": "Reconnect after the award times out and don't grant it twice",
+    "term": "Idempotent"
+  },
+  {
+    "query": "What ID should I reuse when retrying the same redemption request?",
+    "term": "Idempotency key"
+  },
+  {
+    "query": "Which client identifier lets the server recognize a repeated request?",
+    "term": "Idempotency key"
+  },
+  {
+    "query": "How long does the server remember a retry key?",
+    "term": "Idempotency window"
+  },
+  {
+    "query": "Can a duplicate request run again after the idempotency record expires?",
+    "term": "Idempotency window"
+  },
+  {
+    "query": "How soon do duplicate request IDs expire?",
+    "term": "Idempotency window"
+  },
+  {
+    "query": "The queue sent the same reward event twice and my balance doubled",
+    "term": "Idempotent consumer"
+  },
+  {
+    "query": "Can the message broker guarantee exactly one delivery per message?",
+    "term": "Exactly-once delivery"
+  },
+  {
+    "query": "Allow only one claim row per player and quest in the database",
+    "term": "Unique constraint"
+  },
+  {
+    "query": "Record the claim and credit the coins together or roll both back",
+    "term": "Transaction"
+  },
+  {
+    "query": "Don't give me a collectible I already own in a random drop",
+    "term": "Duplicate protection"
+  },
+  {
+    "query": "Stop dropping gear I already own",
+    "term": "Duplicate protection"
+  },
+  {
+    "query": "Find the screenshot that matches my description of the gate",
+    "term": "Multimodal retrieval"
+  },
+  {
+    "query": "Can I search images and notes together with a text query?",
+    "term": "Multimodal retrieval"
+  },
+  {
+    "query": "Use this picture to find the matching playtest notes",
+    "term": "Multimodal retrieval"
+  },
+  {
+    "query": "Search my screenshots by describing what's in them",
+    "term": "Multimodal retrieval"
+  },
+  {
+    "query": "Can one model understand both images and text?",
+    "term": "Multimodal model"
+  },
+  {
+    "query": "Extract the words from the screenshot of the inventory",
+    "term": "Optical character recognition"
+  },
+  {
+    "query": "Combine keyword and vector search for the same query",
+    "term": "Hybrid search"
+  },
+  {
+    "query": "Base each claim in the answer on evidence from the playtest",
+    "term": "Grounding"
+  },
+  {
+    "query": "Only use the evidence in my notes when answering",
+    "term": "Grounding"
+  },
+  {
+    "query": "Make the assistant stick to the playtest evidence",
+    "term": "Grounding"
+  },
+  {
+    "query": "Show me which statements actually match what the notes say",
+    "term": "Groundedness"
+  },
+  {
+    "query": "Which claims in that answer are actually supported by the sources?",
+    "term": "Groundedness"
+  },
+  {
+    "query": "How much of the generated answer is backed up by the retrieved passages?",
+    "term": "Groundedness"
+  },
+  {
+    "query": "Does the generated text match the citations?",
+    "term": "Groundedness"
+  },
+  {
+    "query": "Show me which notes the agent retrieved before it answered",
+    "term": "Agent trace"
+  },
+  {
+    "query": "Show the new coin balance before the server confirms the reward",
+    "term": "Optimistic UI"
+  },
+  {
+    "query": "Undo the coin increase if the server rejects my claim",
+    "term": "Optimistic rollback"
+  },
+  {
+    "query": "Can we pause the hold timer when I switch browser tabs?",
+    "term": "Page Visibility API"
+  },
+  {
+    "query": "Keep my website settings after I close and reopen the browser",
+    "term": "localStorage"
+  },
+  {
+    "query": "Remember this draft if I reload the tab but forget it when I close the tab",
+    "term": "sessionStorage"
+  },
+  {
+    "query": "An old inventory request finished last and replaced the latest list",
+    "term": "Stale response"
+  },
+  {
+    "query": "Keep firing as long as the button stays down",
+    "term": "Hold to repeat"
+  },
+  {
+    "query": "Hold the button to build up power for one big strike",
+    "term": "Charged attack"
+  },
+  {
+    "query": "Invite a friend to my party before the match starts",
+    "term": "Party invite"
+  },
+  {
+    "query": "Why does the boss turn to follow me during the swing?",
+    "term": "Attack tracking"
+  },
+  {
+    "query": "How long should we hold the landing pose?",
+    "term": "Animation timing"
+  },
+  {
+    "query": "How steep a hill can the player climb?",
+    "term": "Slope limit"
+  },
+  {
+    "query": "Search my notes before answering a question",
+    "term": "RAG"
+  },
+  {
+    "query": "Which values describe the current state of the game?",
+    "term": "Game state"
+  },
+  {
+    "query": "Slow the entire game down for this one scene",
+    "term": "Time scale"
+  },
+  {
+    "query": "Make my basic attacks come out faster",
+    "term": "Attack speed"
+  }
+]

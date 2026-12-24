@@ -162,11 +162,12 @@
   "aka": [
    "transactions",
    "all or nothing",
-   "save both changes"
+   "save both changes",
+   "commit or roll back together"
   ],
   "area": "backend",
   "what": "A group of database changes that all succeed or all roll back.",
-  "say": "Wrap the transfer in a transaction."
+  "say": "Record the claim and credit the coins together. If either change fails, roll both back."
  },
  {
   "term": "Deadlock",
@@ -196,7 +197,12 @@
    "clicking buy twice",
    "prevent double orders",
    "safe to retry",
-   "same effect on retry"
+   "same effect on retry",
+   "idempotent redemption",
+   "retry the reward claim",
+   "grant the reward once",
+   "claim again after reconnect",
+   "award times out on reconnect"
   ],
   "area": "backend",
   "what": "Repeating the same operation has the same intended effect as doing it once. Individual responses or log entries may still differ.",
@@ -1351,7 +1357,13 @@
    "player tells",
    "attack tells",
    "about to attack",
-   "see a friend wind up"
+   "see a friend wind up",
+   "attack cue",
+   "cue before the enemy swings",
+   "incoming blade warning",
+   "warning before the hit",
+   "boss attack tell",
+   "winding up a strike"
   ],
   "area": "gaming",
   "what": "A cue that shows a player or enemy is about to attack.",
@@ -1414,7 +1426,8 @@
    "spam quick attacks",
    "attacks per second",
    "time between swings",
-   "how fast can I attack"
+   "how fast can I attack",
+   "faster basic attacks"
   ],
   "area": "gaming",
   "what": "How many strikes a character can start per second.",
@@ -1991,10 +2004,11 @@
    "injury cue",
    "injury indicator",
    "getting hurt",
-   "notice when I get hit"
+   "notice when I get hit",
+   "tell when I hit an enemy"
   ],
   "area": "gaming",
-  "what": "Visual, sound or controller cues that tell the player a hit landed and help give it weight.",
+  "what": "Visual, sound or controller cues that tell the player a hit landed and convey its force.",
   "say": "Make it obvious when my spear or sword hits an enemy. Time a satisfying sound and reaction to the point of impact."
  },
  {
@@ -2598,7 +2612,9 @@
   "term": "Duplicate protection",
   "aka": [
    "no repeats",
-   "avoid duplicate rewards"
+   "avoid duplicate rewards",
+   "collectible I already own",
+   "dropping gear I already own"
   ],
   "area": "gaming",
   "what": "A rule that reduces or prevents rewards the player already owns.",
@@ -3419,7 +3435,8 @@
   "term": "Slope limit",
   "aka": [
    "max walkable angle",
-   "steep slope"
+   "steep slope",
+   "how steep a hill"
   ],
   "area": "gaming",
   "what": "The steepest surface a character can walk up.",
@@ -3652,7 +3669,8 @@
   "term": "Juggle",
   "aka": [
    "air combo",
-   "airborne combo"
+   "airborne combo",
+   "keep an enemy in the air"
   ],
   "area": "gaming",
   "what": "A sequence of hits that keeps a target in the air.",
@@ -3732,7 +3750,8 @@
   "term": "Attack tracking",
   "aka": [
    "turn during swing",
-   "homing melee"
+   "homing melee",
+   "enemy keeps turning during an attack"
   ],
   "area": "gaming",
   "what": "How much a move adjusts its direction as the target moves.",
@@ -3764,7 +3783,8 @@
   "term": "Cleave",
   "aka": [
    "sweep attack",
-   "melee multi-target"
+   "melee multi-target",
+   "several enemies in one swing"
   ],
   "area": "gaming",
   "what": "One melee swing can strike several targets along its path.",
@@ -3927,7 +3947,11 @@
   "term": "Channeling",
   "aka": [
    "channeled ability",
-   "continuous casting"
+   "continuous casting",
+   "channeled interaction",
+   "sustain a spell",
+   "interrupt the spell",
+   "maintain a healing beam"
   ],
   "area": "gaming",
   "what": "Maintaining an action over time to sustain or complete an effect.",
@@ -4594,7 +4618,8 @@
   "aka": [
    "overlap zone",
    "trigger zone",
-   "trigger collider"
+   "trigger collider",
+   "invisible zone"
   ],
   "area": "gaming",
   "what": "An invisible region that detects entry or exit without blocking movement.",
@@ -5869,28 +5894,35 @@
   "term": "Foot IK",
   "aka": [
    "foot placement",
-   "ground alignment"
+   "ground alignment",
+   "align feet to slope"
   ],
   "area": "gaming",
   "what": "Adjusting legs and feet at runtime to match the surface under each foot.",
-  "say": "Keep both feet planted on uneven stairs without floating above the steps."
+  "say": "Match each sole to the slope of the ramp. Keep both feet planted on uneven stairs."
  },
  {
   "term": "Foot locking",
   "aka": [
    "foot pinning",
-   "foot planting"
+   "foot planting",
+   "keep the planted foot still"
   ],
   "area": "gaming",
   "what": "Holding a planted foot in place until the animation lifts it again.",
-  "say": "Lock the front foot during the turn so it stays on the same stone."
+  "say": "Keep the planted foot on the same plank as the deck moves. Release it when the foot lifts for the next step."
  },
  {
   "term": "Foot sliding",
   "aka": [
    "foot skating",
    "feet slide",
-   "moonwalking"
+   "moonwalking",
+   "feet skate",
+   "boots slide",
+   "feet slipping on a slope",
+   "feet drift on the deck",
+   "shoes are skating"
   ],
   "area": "gaming",
   "what": "The feet appear to glide across the ground during a step that should stay planted.",
@@ -6011,11 +6043,15 @@
   "aka": [
    "ease in",
    "ease out",
-   "slow in slow out"
+   "slow in slow out",
+   "ease in and out",
+   "smooth start and stop",
+   "ease to a stop",
+   "ease the gate to a stop"
   ],
   "area": "gaming",
   "what": "Changing how quickly a motion starts, travels or stops.",
-  "say": "Ease into the swing and stop sharply at contact."
+  "say": "Have the ferry start slowly and ease to a stop as it reaches the dock."
  },
  {
   "term": "Animation timing",
@@ -6225,7 +6261,9 @@
   "term": "Animation event",
   "aka": [
    "animation notify",
-   "anim notify"
+   "anim notify",
+   "trigger on a specific animation frame",
+   "specific frame of the attack"
   ],
   "area": "gaming",
   "what": "A marker that triggers a sound, effect or action at a particular point in a clip.",
@@ -8251,11 +8289,16 @@
   "term": "Story flag",
   "aka": [
    "quest flag",
-   "narrative variable"
+   "narrative variable",
+   "quest completion flag",
+   "rescue quest resets",
+   "one-time rescue",
+   "already rescued",
+   "prisoners I freed"
   ],
   "area": "gaming",
   "what": "A stored fact about a choice or event used to change later content.",
-  "say": "Remember whether I saved the scout and change the next conversation."
+  "say": "Remember I already rescued the scout in this save slot. Change the next conversation after I restart so I only have to free the captive once."
  },
  {
   "term": "Quest chain",
@@ -8556,7 +8599,9 @@
   "term": "Game onboarding",
   "aka": [
    "first time player experience",
-   "FTUE"
+   "FTUE",
+   "teach new players the controls",
+   "first time someone plays"
   ],
   "area": "gaming",
   "what": "The first steps that introduce new players to controls, goals and systems.",
@@ -8794,11 +8839,14 @@
    "drop in drop out",
    "join in progress",
    "join halfway through",
-   "join a running game"
+   "join a running game",
+   "join a game already in progress",
+   "jump in without restarting",
+   "join mid match"
   ],
   "area": "gaming",
   "what": "A teammate can join an ongoing session without restarting it.",
-  "say": "Let a friend join the run between encounters and leave without ending it."
+  "say": "Let a friend join my game while I’m already playing. Start them near the rest of the team."
  },
  {
   "term": "PvP",
@@ -12868,11 +12916,12 @@
   "aka": [
    "aria-live",
    "screen reader announcement",
-   "live updates"
+   "live updates",
+   "screen reader announce updates"
   ],
   "area": "accessibility",
   "what": "An area whose updates can be announced without moving focus.",
-  "say": "Announce the new result count in a polite live region."
+  "say": "Have the screen reader announce updates to the party list through a polite live region."
  },
  {
   "term": "Status message",
@@ -12882,11 +12931,12 @@
    "operation result",
    "announce the number of results",
    "how many search results",
-   "announce progress without moving focus"
+   "announce progress without moving focus",
+   "saved without moving keyboard focus"
   ],
   "area": "accessibility",
   "what": "A message reporting a result or progress without taking focus.",
-  "say": "Expose the Saved notice as a status message."
+  "say": "Let me know the rescue was saved without moving keyboard focus."
  },
  {
   "term": "Visually hidden",
@@ -12918,11 +12968,16 @@
    "colour alone",
    "color blind friendly",
    "distinguish by shape",
-   "can't see red or green"
+   "can't see red or green",
+   "non-color cue",
+   "icon as well as color",
+   "distinguish without color",
+   "use symbols as well as colors",
+   "color isn’t the only way"
   ],
   "area": "accessibility",
   "what": "Keeping meaning clear even when colors cannot be distinguished.",
-  "say": "Show form errors with words too, without relying on red."
+  "say": "Show form errors with symbols and words. Help me tell the buttons apart without relying on red or green."
  },
  {
   "term": "Forced colors",
@@ -14403,11 +14458,14 @@
   "aka": [
    "CSS easing",
    "easing curve",
-   "cubic-bezier"
+   "cubic-bezier",
+   "transition timing function",
+   "animation timing function",
+   "CSS transition speed"
   ],
   "area": "css",
   "what": "How the speed of a transition changes over its duration.",
-  "say": "Ease the panel to a gentle stop as it opens."
+  "say": "Set the panel’s CSS transition-timing-function property so it speeds up, then slows down near the end."
  },
  {
   "term": "Backdrop filter",
@@ -14779,7 +14837,8 @@
   "aka": [
    "local storage API",
    "persistent browser storage",
-   "remember after closing"
+   "remember after closing",
+   "remember website settings across visits"
   ],
   "area": "frontend",
   "what": "Browser storage for small string values by origin across visits.",
@@ -14790,11 +14849,12 @@
   "aka": [
    "tab storage",
    "per tab storage",
-   "temporary browser storage"
+   "temporary browser storage",
+   "storage until the tab closes"
   ],
   "area": "frontend",
   "what": "Browser storage scoped to an origin and the current tab's session.",
-  "say": "Keep this tab's draft form after a refresh."
+  "say": "Keep this tab’s draft form after a refresh or reload. Forget it when I close the tab."
  },
  {
   "term": "IndexedDB",
@@ -15088,7 +15148,9 @@
    "useOptimistic",
    "show changes before saving",
    "show changes right away",
-   "undo it if the save fails"
+   "undo it if the save fails",
+   "before the server confirms",
+   "show the new balance immediately"
   ],
   "area": "frontend",
   "what": "Showing a likely outcome immediately while a request is pending.",
@@ -15201,7 +15263,9 @@
   "term": "Pointer capture",
   "aka": [
    "setPointerCapture",
-   "keep tracking drag"
+   "keep tracking drag",
+   "keep receiving pointer events",
+   "pointer events outside the element"
   ],
   "area": "frontend",
   "what": "Directing later pointer events to one element until capture ends.",
@@ -15564,7 +15628,9 @@
    "avoid getting charged twice",
    "same retry ID",
    "one key for retries",
-   "identify repeated requests"
+   "identify repeated requests",
+   "reuse the same request ID",
+   "redemption request ID"
   ],
   "area": "api",
   "what": "A client-supplied identifier that lets a server recognize a repeated operation.",
@@ -16602,7 +16668,9 @@
    "prevent duplicate values",
    "unique field",
    "same username",
-   "no repeated names"
+   "no repeated names",
+   "one claim row per player",
+   "unique pair of columns"
   ],
   "area": "database",
   "what": "A database rule that rejects duplicate key values, with special handling for nulls.",
@@ -21006,7 +21074,7 @@
   ],
   "area": "ai",
   "what": "A model that handles multiple kinds of data, such as text and images.",
-  "say": "Use a multimodal model to compare a diagram with its description."
+  "say": "Use a model that can understand both images and text to compare a diagram with its description."
  },
  {
   "term": "Fine-tuning",
@@ -21243,11 +21311,14 @@
    "anchor answers in sources",
    "use only the supplied evidence",
    "use only my notes",
-   "base answers on these documents"
+   "base answers on these documents",
+   "evidence grounding",
+   "base each claim on evidence",
+   "use the evidence in my notes"
   ],
   "area": "ai",
   "what": "Connecting model responses to specific evidence or verified external information.",
-  "say": "Base the answers on the notes I gave you and say when they don't cover the question."
+  "say": "Have the assistant stick to the evidence in the playtest notes I gave it. Say when the notes don’t cover the question."
  },
  {
   "term": "Embedding",
@@ -21302,7 +21373,7 @@
   ],
   "area": "ai",
   "what": "Combining results from multiple retrieval approaches, often keyword and vector search.",
-  "say": "Use hybrid search to match both exact acronyms and everyday descriptions."
+  "say": "Run the same query against keywords and vectors to match both exact acronyms and everyday descriptions."
  },
  {
   "term": "Query expansion",
@@ -22857,7 +22928,9 @@
    "one tap option",
    "single button press",
    "single press",
-   "tap instead of mashing"
+   "tap instead of mashing",
+   "tap once instead of holding",
+   "replace a long hold with a tap"
   ],
   "area": "accessibility",
   "what": "An option that replaces a hold or a series of repeated presses with one tap.",
@@ -22901,7 +22974,9 @@
   "aka": [
    "hold time",
    "press and hold duration",
-   "long press threshold"
+   "long press threshold",
+   "how many seconds to hold",
+   "how long to hold the button"
   ],
   "area": "gaming",
   "what": "The time a button must stay down before a hold action activates.",
@@ -23266,7 +23341,8 @@
    "account stash",
    "common item storage",
    "shared chest",
-   "store gear together"
+   "store gear together",
+   "leave gear in a chest"
   ],
   "area": "gaming",
   "what": "Inventory space that more than one permitted character or player can access.",
@@ -23492,7 +23568,9 @@
   "aka": [
    "group quest credit",
    "quest credit",
-   "co-op progression"
+   "co-op progression",
+   "counts for the whole party",
+   "count for everyone in my party"
   ],
   "area": "gaming",
   "what": "A rule allowing one player's objective completion to count toward other eligible players' quests.",
@@ -24647,7 +24725,8 @@
    "separate inventories",
    "player's bag",
    "keep bags separate",
-   "own backpack"
+   "own backpack",
+   "keep our bags separate"
   ],
   "area": "gaming",
   "what": "An inventory belonging to one player or character, separate from shared storage.",
@@ -25706,11 +25785,12 @@
   "aka": [
    "undo an optimistic update",
    "revert failed save",
-   "undo the like"
+   "undo the like",
+   "restore the old balance after a failed request"
   ],
   "area": "frontend",
   "what": "Restoring the previous UI state when a change displayed before confirmation fails.",
-  "say": "If saving the like fails, undo just that change and keep newer edits."
+  "say": "If the server rejects my claim, undo the coin increase. Keep any newer changes to the balance."
  },
  {
   "term": "Query invalidation",
@@ -26169,7 +26249,8 @@
    "process a message once",
    "same queue message twice",
    "duplicate event",
-   "avoid repeating the update"
+   "avoid repeating the update",
+   "process a reward event once"
   ],
   "area": "backend",
   "what": "A message handler designed so processing a repeated delivery has the same intended effect as processing it once.",
@@ -26253,7 +26334,8 @@
   "term": "Exactly-once delivery",
   "aka": [
    "exactly once messaging",
-   "avoid duplicate delivery"
+   "avoid duplicate delivery",
+   "exactly one delivery per message"
   ],
   "area": "backend",
   "what": "A guarantee against duplicate delivery within a service's stated scope. External effects can still require separate safeguards.",
@@ -27438,7 +27520,8 @@
    "memory lookup results",
    "search trace",
    "RAG trace",
-   "what the hook looked up"
+   "what the hook looked up",
+   "which notes the agent retrieved"
   ],
   "area": "ai",
   "what": "A record of observable events in an agent run, such as model calls, tool calls and handoffs. A retrieval trace can list the notes a search returned.",
@@ -30770,5 +30853,163 @@
   "area": "ai",
   "what": "Code that runs when the user submits a prompt, before the agent processes it. It can add context such as relevant notes.",
   "say": "Run a local search when I send a prompt and attach the matching notes. Keep the original wording intact."
+ },
+ {
+  "term": "Escort quest",
+  "aka": [
+   "escort mission",
+   "protect the convoy",
+   "guard the caravan",
+   "protect the cart",
+   "guide an NPC to safety",
+   "escort the prisoner"
+  ],
+  "area": "gaming",
+  "what": "A mission to guide a character or convoy to a destination safely. You might protect a cart from attackers or keep a captive alive along the route.",
+  "say": "Let me walk the rescued villager back to safety. Count the escort as complete once we both reach the ferry."
+ },
+ {
+  "term": "Hold interaction",
+  "aka": [
+   "hold to interact",
+   "hold to open",
+   "hold to confirm",
+   "hold the button until",
+   "let go halfway through"
+  ],
+  "area": "gaming",
+  "what": "An action such as opening a door that requires a button to be held for a set time. Letting go early can cancel the action or pause progress.",
+  "say": "Fill a ring while I hold the button to open the chest. Reset the ring if I let go halfway through."
+ },
+ {
+  "term": "Winch",
+  "aka": [
+   "cable drum",
+   "reel in the rope",
+   "wind up the cable",
+   "shorten the cable",
+   "hand winch"
+  ],
+  "area": "gaming",
+  "what": "A mechanism that winds a rope or cable around a drum to pull or lift a load.",
+  "say": "Let me turn the crank to pull the ferry toward the dock. Stop winding when the boat reaches the landing."
+ },
+ {
+  "term": "Boarding",
+  "aka": [
+   "board the ferry",
+   "board the ship",
+   "passenger boarding",
+   "get on the boat",
+   "walk up the gangplank",
+   "climb aboard"
+  ],
+  "area": "gaming",
+  "what": "Getting a character onto a vessel or vehicle. A game can check whether every passenger is aboard before setting sail.",
+  "say": "Let players walk onto the ferry. Count each passenger once and remove them from the count if they step ashore."
+ },
+ {
+  "term": "Party inventory",
+  "aka": [
+   "party gear overview",
+   "party inventory screen",
+   "group inventory",
+   "whole party is carrying",
+   "everyone’s gear",
+   "which teammate has the key"
+  ],
+  "area": "gaming",
+  "what": "A view of the items carried by a group. It can show each character’s bag separately or combine supplies the party shares.",
+  "say": "List everyone’s gear side by side so I can check which teammate has the key. Leave private items out of the group view."
+ },
+ {
+  "term": "Hotseat multiplayer",
+  "aka": [
+   "hot seat",
+   "pass and play",
+   "pass the controller",
+   "pass one controller",
+   "take turns on the same computer"
+  ],
+  "area": "gaming",
+  "what": "A local mode where players take turns using the same device. Hand the controls to the next person after each turn.",
+  "say": "Hide my hand of cards and ask me to pass the controller before showing the next player’s hand."
+ },
+ {
+  "term": "Moving platform",
+  "aka": [
+   "moving floor",
+   "moving ramp",
+   "ride a platform",
+   "move with the elevator"
+  ],
+  "area": "gaming",
+  "what": "A surface that carries a character as it moves, such as an elevator or the deck of a ferry.",
+  "say": "Carry the player along as the lift rises. Let them walk off when it reaches the ledge."
+ },
+ {
+  "term": "Overlap event",
+  "aka": [
+   "begin overlap",
+   "end overlap",
+   "overlap callback",
+   "trigger enter event",
+   "trigger exit event",
+   "collider overlap"
+  ],
+  "area": "gaming",
+  "what": "A notification sent when two collision shapes start or stop overlapping. It can signal that someone entered or left a zone.",
+  "say": "Fire once when a player enters the rescue zone. Clear the prompt when they step out of the trigger."
+ },
+ {
+  "term": "pointercancel event",
+  "aka": [
+   "pointercancel",
+   "browser cancels a touch",
+   "cancelled touch",
+   "pointerup never arrives"
+  ],
+  "area": "frontend",
+  "what": "A browser event that ends a pointer interaction before the usual release, for example when the browser starts scrolling in response to a touch.",
+  "say": "Cancel the hold timer and clear the pressed state on pointercancel so a swipe cannot confirm the purchase."
+ },
+ {
+  "term": "Idempotency window",
+  "aka": [
+   "deduplication window",
+   "idempotency key expiry",
+   "idempotency retention period",
+   "retry key lifetime"
+  ],
+  "area": "backend",
+  "what": "How long a server remembers an idempotency key used for retries. After the record expires, a duplicate request may count as new.",
+  "say": "Test a reward claim just before and after the retry key expires. Keep a durable receipt for one-time rewards."
+ },
+ {
+  "term": "Multimodal retrieval",
+  "aka": [
+   "multimodal search",
+   "cross-modal retrieval",
+   "text to image search",
+   "text query for images",
+   "image to text retrieval",
+   "image search by description",
+   "search screenshots by description"
+  ],
+  "area": "ai",
+  "what": "Looking up information across kinds of content such as text and images. A written description can retrieve a screenshot, or a picture can lead to matching notes.",
+  "say": "Search screenshots by describing the broken gate. Show each original image alongside the matching playtest notes."
+ },
+ {
+  "term": "Groundedness",
+  "aka": [
+   "groundedness check",
+   "citation support",
+   "claims supported by evidence",
+   "statements match the notes"
+  ],
+  "area": "ai",
+  "what": "How much of a generated answer is backed up by the supplied evidence. Even a well-supported answer can be wrong if its sources are wrong.",
+  "say": "Check whether the statements in the generated text actually match the cited notes. Flag “the door opened” if the retrieved passages only mention turning the handle."
  }
 ]

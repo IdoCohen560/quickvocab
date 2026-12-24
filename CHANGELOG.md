@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added 12 terms and 128 lookup questions about escorts, party controls, moving platforms, canceled touches, reward retries and evidence for AI answers. The glossary now has 2,671 terms and 9,654 aliases.
 - Added component visibility and 22 searches for missing character parts, limping, stun timers and controller feedback.
 
 - Improved searches for short questions about game controls, web development, backend services and machine learning. Both platforms use the same tie-breaking rules.
