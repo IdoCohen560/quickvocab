@@ -12,7 +12,7 @@ public sealed class ConceptSearch
     static readonly HashSet<string> Stop = new HashSet<string>((
         "what that this with when word term called does have from thing make like your about which where there their").Split(' '));
     static readonly HashSet<string> Short = new HashSet<string>((
-        "hit lag aim map api hud fps bar bot mob npc sql url css dom ram vfx sfx dpi hdr rgb hzb tsr gpu cpu art ink key tap pad " +
+        "hit lag aim map api hud fps bar bot mob npc sql url css dom ram vfx sfx dpi hdr rgb hzb tsr iou nms gpu cpu art ink key tap pad " +
         "ui hp mp xp aoe ttk dot dps run rig web bug app").Split(' '));
 
     static string Norm(string text) { return Punctuation.Replace(text.ToLowerInvariant(), ""); }

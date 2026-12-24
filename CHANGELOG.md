@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Both desktop apps recognize IoU and NMS inside questions. Added 10 lookup checks covering box overlap, duplicate detections and a word containing the letters “iou”.
+- Added 28 terms and 158 lookup questions for breakable scenery, NPC routes, combat timing, shop layouts, browser events, retries and computer vision. The glossary now has 2,728 terms and 10,542 aliases.
 - Added 9 rendering and animation terms and 83 lookup checks for visibility tests, GPU waits, upscaling, moving light and limb placement. Both desktop apps recognize HZB and TSR inside questions. The glossary now has 2,700 terms and 10,025 aliases.
 
 - Added 20 terms and 110 lookup checks for queued moves, shared pauses, docking, townspeople, map symbols, web controls, message delivery and machine learning. The glossary now has 2,691 terms and 9,918 aliases.

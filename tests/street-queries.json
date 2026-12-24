@@ -1,0 +1,674 @@
+[
+  {
+    "query": "Can I break down a wall with a heavy hit?",
+    "term": "Destructible environment"
+  },
+  {
+    "query": "Could a companion punch through the brickwork to open a shortcut?",
+    "term": "Destructible environment"
+  },
+  {
+    "query": "I want some breakable scenery on the way to the shops",
+    "term": "Destructible environment"
+  },
+  {
+    "query": "Let players smash through a wall to reach a new path",
+    "term": "Destructible environment"
+  },
+  {
+    "query": "Which Unreal asset holds the fractured parts of a wall?",
+    "term": "Geometry Collection"
+  },
+  {
+    "query": "Can I make a Geometry Collection out of several meshes?",
+    "term": "Geometry Collection"
+  },
+  {
+    "query": "What is a Chaos destruction asset?",
+    "term": "Geometry Collection"
+  },
+  {
+    "query": "Split the mesh into smaller shards along the cracks",
+    "term": "Mesh fracturing"
+  },
+  {
+    "query": "How do I fracture the wall along the joints between bricks?",
+    "term": "Mesh fracturing"
+  },
+  {
+    "query": "Can I change the fracture pattern without changing the wall's size?",
+    "term": "Mesh fracturing"
+  },
+  {
+    "query": "Make some of the pieces stay together when the wall breaks",
+    "term": "Fracture cluster"
+  },
+  {
+    "query": "Why does the whole wall fall apart on the first impact?",
+    "term": "Fracture cluster"
+  },
+  {
+    "query": "How can I make chunks break apart in stages?",
+    "term": "Fracture cluster"
+  },
+  {
+    "query": "What do you call the flying debris after a wall breaks?",
+    "term": "Debris"
+  },
+  {
+    "query": "The moving fragments should land near the gate",
+    "term": "Debris"
+  },
+  {
+    "query": "There's rubble all over the ground after the hit",
+    "term": "Debris"
+  },
+  {
+    "query": "Knock a few loose bricks out of the wall",
+    "term": "Debris"
+  },
+  {
+    "query": "Can we remove loose fragments after a couple seconds?",
+    "term": "Debris cleanup"
+  },
+  {
+    "query": "The small pieces should settle and disappear",
+    "term": "Debris cleanup"
+  },
+  {
+    "query": "Does remove on sleep make the broken pieces disappear?",
+    "term": "Debris cleanup"
+  },
+  {
+    "query": "Give the fragments a single push when they break loose",
+    "term": "Impulse"
+  },
+  {
+    "query": "Stop simulating the rubble once it settles",
+    "term": "Physics sleeping"
+  },
+  {
+    "query": "Can we get a burst of brick dust on impact?",
+    "term": "Particle effect"
+  },
+  {
+    "query": "Where can NPCs walk in the street?",
+    "term": "Navigation mesh"
+  },
+  {
+    "query": "Show the walkable ground around the market stalls",
+    "term": "Navigation mesh"
+  },
+  {
+    "query": "What is the map of connected walkable polygons?",
+    "term": "Navigation mesh"
+  },
+  {
+    "query": "How do I carve a hole in the navmesh under a cart?",
+    "term": "NavMesh carving"
+  },
+  {
+    "query": "What is NavMesh carving?",
+    "term": "NavMesh carving"
+  },
+  {
+    "query": "Make a parked wagon cut a hole in the walkable area",
+    "term": "NavMesh carving"
+  },
+  {
+    "query": "Update the navmesh after the wall collapses",
+    "term": "Navigation mesh rebuild"
+  },
+  {
+    "query": "Can the villagers walk through the gap once the wall breaks?",
+    "term": "Navigation mesh rebuild"
+  },
+  {
+    "query": "Only rebuild navigation tiles close to the broken bridge",
+    "term": "Navigation mesh rebuild"
+  },
+  {
+    "query": "Recalculate the route if a door opens",
+    "term": "Path replanning"
+  },
+  {
+    "query": "Why is everyone still taking the long way after we opened a shortcut?",
+    "term": "Path replanning"
+  },
+  {
+    "query": "Can the guide find another route if this gate closes?",
+    "term": "Path replanning"
+  },
+  {
+    "query": "Townspeople need to steer around each other in narrow streets",
+    "term": "Local avoidance"
+  },
+  {
+    "query": "Let pedestrians swerve around people coming the other way",
+    "term": "Local avoidance"
+  },
+  {
+    "query": "My followers can't find their way around the rubble",
+    "term": "Pathfinding"
+  },
+  {
+    "query": "What connects two walkable areas when a guard has to jump between them?",
+    "term": "Nav link"
+  },
+  {
+    "query": "Let NPCs jump across a gap to the next ledge",
+    "term": "Nav link"
+  },
+  {
+    "query": "Can we check for swept contact as the fist moves?",
+    "term": "Shape cast"
+  },
+  {
+    "query": "Run a sphere trace between the two hand positions",
+    "term": "Shape cast"
+  },
+  {
+    "query": "Sweep the hitbox between updates to catch a fast strike",
+    "term": "Shape cast"
+  },
+  {
+    "query": "My fist passes right through the wall when I move too fast",
+    "term": "Tunneling"
+  },
+  {
+    "query": "How did a fast enemy clip through a thin wall?",
+    "term": "Tunneling"
+  },
+  {
+    "query": "Where did my hammer hit the stone?",
+    "term": "Impact point"
+  },
+  {
+    "query": "At what fraction of the sweep did the shapes first touch?",
+    "term": "Time of impact"
+  },
+  {
+    "query": "When do the objects first collide during this motion?",
+    "term": "Time of impact"
+  },
+  {
+    "query": "How do I get the first contact time along a trace?",
+    "term": "Time of impact"
+  },
+  {
+    "query": "The debris blocks the camera and I lose sight of my character",
+    "term": "Occlusion"
+  },
+  {
+    "query": "Make the wall see through while I walk behind it",
+    "term": "Occluder fading"
+  },
+  {
+    "query": "A glancing hit should do less damage",
+    "term": "Glancing blow"
+  },
+  {
+    "query": "The edge of my sword barely grazes the target",
+    "term": "Glancing blow"
+  },
+  {
+    "query": "What is a weak hit that just grazes the armor?",
+    "term": "Glancing blow"
+  },
+  {
+    "query": "Can we reduce encounter pressure after the first room?",
+    "term": "Combat intensity"
+  },
+  {
+    "query": "There is too much pressure from enemies while I'm getting up",
+    "term": "Combat intensity"
+  },
+  {
+    "query": "Too many threats at once make this fight overwhelming",
+    "term": "Combat intensity"
+  },
+  {
+    "query": "Let me have a breather between fights",
+    "term": "Pacing"
+  },
+  {
+    "query": "Give players time to breathe between waves",
+    "term": "Pacing"
+  },
+  {
+    "query": "Why do the enemies all attack at the same time?",
+    "term": "Attack slots"
+  },
+  {
+    "query": "Can the enemies take turns attacking instead of rushing me together?",
+    "term": "Attack slots"
+  },
+  {
+    "query": "Which animation events can trigger a sound?",
+    "term": "Animation event"
+  },
+  {
+    "query": "Play a sound on the contact frame of the punch",
+    "term": "Animation event"
+  },
+  {
+    "query": "The animation should trigger the hit when the fist reaches the wall",
+    "term": "Animation event"
+  },
+  {
+    "query": "How long is hit recovery for the character taking the blow?",
+    "term": "Hitstun"
+  },
+  {
+    "query": "How long does it take to recover when I get hit?",
+    "term": "Hitstun"
+  },
+  {
+    "query": "How soon can I move once I swing?",
+    "term": "Recovery"
+  },
+  {
+    "query": "Shorten the time after my attack before I can dodge",
+    "term": "Recovery"
+  },
+  {
+    "query": "How much time do I have to react to the warning?",
+    "term": "Response window"
+  },
+  {
+    "query": "Measure the delay between pressing block and seeing the shield move",
+    "term": "Input latency"
+  },
+  {
+    "query": "Can the smith balance my weapon?",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "Let me pay to improve my spear at the forge",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "Can I reinforce my armor without buying a new set?",
+    "term": "Equipment upgrade"
+  },
+  {
+    "query": "Which armor helps against bigger enemies when I block?",
+    "term": "Block chance"
+  },
+  {
+    "query": "Ask me before I confirm an upgrade",
+    "term": "Confirmation dialog"
+  },
+  {
+    "query": "At 720p the item tooltip covers the last row",
+    "term": "UI overlap"
+  },
+  {
+    "query": "The tooltip blocks the last option in the shop",
+    "term": "UI overlap"
+  },
+  {
+    "query": "Prevent text overlap when both lines get longer",
+    "term": "UI overlap"
+  },
+  {
+    "query": "Fit the menu on the smaller display without shrinking the text",
+    "term": "Reflow"
+  },
+  {
+    "query": "Can we rearrange the panels and keep the same font size?",
+    "term": "Reflow"
+  },
+  {
+    "query": "The bottom line gets clipped at the edge of the panel",
+    "term": "Text clipping"
+  },
+  {
+    "query": "How much space between rows should the grid leave?",
+    "term": "Gutter"
+  },
+  {
+    "query": "Separate the list and preview, with room below them for a footer",
+    "term": "Layout grid"
+  },
+  {
+    "query": "Reserve space for the footer underneath the two columns",
+    "term": "Layout grid"
+  },
+  {
+    "query": "Show the item details next to the list",
+    "term": "Detail pane"
+  },
+  {
+    "query": "Put the list and preview side by side",
+    "term": "Split view"
+  },
+  {
+    "query": "Keep the focused item visible when the sticky footer is open",
+    "term": "Focus not obscured"
+  },
+  {
+    "query": "Move the tooltip above the last row when it would go off screen",
+    "term": "Tooltip placement"
+  },
+  {
+    "query": "Can we flip the tooltip to the other side of the button?",
+    "term": "Tooltip placement"
+  },
+  {
+    "query": "Scroll an item above the footer when I tab to it",
+    "term": "Scroll padding"
+  },
+  {
+    "query": "Does scroll-padding-bottom help with a sticky footer?",
+    "term": "Scroll padding"
+  },
+  {
+    "query": "Let clicks pass through the overlay to the button below",
+    "term": "pointer-events"
+  },
+  {
+    "query": "The transparent layer blocks clicks in my page",
+    "term": "pointer-events"
+  },
+  {
+    "query": "Which element is under the mouse?",
+    "term": "elementFromPoint"
+  },
+  {
+    "query": "Return the topmost element at these coordinates in the browser",
+    "term": "elementFromPoint"
+  },
+  {
+    "query": "How can I tell when a CSS animation finishes?",
+    "term": "animationend event"
+  },
+  {
+    "query": "Fire a callback at the end of a CSS animation",
+    "term": "animationend event"
+  },
+  {
+    "query": "Wait for the fade transition to end before removing the panel",
+    "term": "transitionend event"
+  },
+  {
+    "query": "What event tells me a CSS transition finishes?",
+    "term": "transitionend event"
+  },
+  {
+    "query": "Track a dragged card when the cursor goes outside",
+    "term": "Pointer capture"
+  },
+  {
+    "query": "Too many retries at the same time keep the service down",
+    "term": "Retry storm"
+  },
+  {
+    "query": "When all clients retry at once the server falls over",
+    "term": "Retry storm"
+  },
+  {
+    "query": "Can we delay retries randomly?",
+    "term": "Retry jitter"
+  },
+  {
+    "query": "The order saved but the event failed to publish",
+    "term": "Dual write"
+  },
+  {
+    "query": "What can go wrong when writing to two systems?",
+    "term": "Dual write"
+  },
+  {
+    "query": "Save the change and the message together in one transaction",
+    "term": "Transactional outbox"
+  },
+  {
+    "query": "I want to send to the queue after the database commits",
+    "term": "Transactional outbox"
+  },
+  {
+    "query": "Only update if the version is still the same",
+    "term": "Optimistic locking"
+  },
+  {
+    "query": "Can an If-Match header prevent overwriting another edit?",
+    "term": "Conditional request"
+  },
+  {
+    "query": "Notify other services when the stock changes",
+    "term": "Event-driven architecture"
+  },
+  {
+    "query": "Don't spend the same coins twice when the purchase is retried",
+    "term": "Idempotent"
+  },
+  {
+    "query": "How do I identify the same moving object across frames?",
+    "term": "Object tracking"
+  },
+  {
+    "query": "Keep the same ID when a detected object moves in a video",
+    "term": "Object tracking"
+  },
+  {
+    "query": "Give each object its own mask in the image",
+    "term": "Instance segmentation"
+  },
+  {
+    "query": "Can the model separate individual people standing beside each other in one photo?",
+    "term": "Instance segmentation"
+  },
+  {
+    "query": "How do I score how much the boxes overlap?",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "Measure overlap of two masks using their shared area",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "Remove duplicate bounding boxes around a single object",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "Only keep the highest scoring of several overlapping boxes",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "Don't let the bot choose moves it can't perform",
+    "term": "Action masking"
+  },
+  {
+    "query": "Exclude impossible moves before the agent makes a choice",
+    "term": "Action masking"
+  },
+  {
+    "query": "Reward the bot for getting closer to the exit",
+    "term": "Reward shaping"
+  },
+  {
+    "query": "Give the agent intermediate rewards for progress toward the goal",
+    "term": "Reward shaping"
+  },
+  {
+    "query": "Can NPC pathfinding choose a route around the stalls?",
+    "term": "Pathfinding"
+  },
+  {
+    "query": "The doorway still has invisible collision",
+    "term": "Invisible wall"
+  },
+  {
+    "query": "Why does a light attack sometimes glance off a shield?",
+    "term": "Glancing blow"
+  },
+  {
+    "query": "Can the enemy show a flinch animation without losing control?",
+    "term": "Hit reaction animation"
+  },
+  {
+    "query": "Show the guard chance before and after I upgrade the armor",
+    "term": "Stat preview"
+  },
+  {
+    "query": "How strict is the response timing on that prompt?",
+    "term": "Response window"
+  },
+  {
+    "query": "Keep lines apart when I increase text spacing",
+    "term": "Text spacing"
+  },
+  {
+    "query": "Reflow the text before making the type any smaller",
+    "term": "Reflow"
+  },
+  {
+    "query": "Why did my detector give me repeated detections of the same object?",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "Can the bot mask out unavailable moves before choosing an action?",
+    "term": "Action masking"
+  },
+  {
+    "query": "What is the punch frame count?",
+    "term": "Frame data"
+  },
+  {
+    "query": "When should I press block and still parry?",
+    "term": "Parry window"
+  },
+  {
+    "query": "Time between pressing block and seeing the shield come up",
+    "term": "Input latency"
+  },
+  {
+    "query": "Is this floor marked as walkable for my NPCs?",
+    "term": "Navigation mesh"
+  },
+  {
+    "query": "How far along the sweep did it hit?",
+    "term": "Time of impact"
+  },
+  {
+    "query": "Can I cue a footstep sound at the right pose?",
+    "term": "Animation event"
+  },
+  {
+    "query": "How much space around a tooltip should we leave near the last row?",
+    "term": "Tooltip placement"
+  },
+  {
+    "query": "We get a flood of retry requests whenever one service goes down",
+    "term": "Retry storm"
+  },
+  {
+    "query": "Give every bike a different pixel mask",
+    "term": "Instance segmentation"
+  },
+  {
+    "query": "What is IoU?",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "What is NMS?",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "What does iou mean?",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "What does nms mean?",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "Compute IoU for two boxes",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "What if I increase the IoU threshold?",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "Will NMS keep the best detection?",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "Does NMS use IoU?",
+    "term": "Intersection over union"
+  },
+  {
+    "query": "Does NMS use IoU?",
+    "term": "Non-maximum suppression"
+  },
+  {
+    "query": "Go back to the previous page",
+    "term": "Back button"
+  },
+  {
+    "query": "Which action wins when there are two things I can do?",
+    "term": "Input priority"
+  },
+  {
+    "query": "Resolve conflicting actions when I grab something while aiming",
+    "term": "Input priority"
+  },
+  {
+    "query": "Can we prioritize a pickup if the grapple has no target?",
+    "term": "Input priority"
+  },
+  {
+    "query": "When I'm aiming and press X or E over nearby armor or a dropped organ it ignores the pickup",
+    "term": "Item pickup"
+  },
+  {
+    "query": "I can't grab loot while aiming",
+    "term": "Item pickup"
+  },
+  {
+    "query": "What happens to the loot at my feet?",
+    "term": "Item pickup"
+  },
+  {
+    "query": "Can you show the item I'll grab before I press X?",
+    "term": "Pickup prompt"
+  },
+  {
+    "query": "The grab icon shows the wrong item",
+    "term": "Pickup prompt"
+  },
+  {
+    "query": "Fix the loot prompt mismatch when I move the mouse",
+    "term": "Pickup prompt"
+  },
+  {
+    "query": "That button hint is wrong",
+    "term": "Contextual prompt"
+  },
+  {
+    "query": "Show the action I can use in this situation",
+    "term": "Contextual prompt"
+  },
+  {
+    "query": "Can the same key do different things?",
+    "term": "Context-sensitive action"
+  },
+  {
+    "query": "I want one button for several actions",
+    "term": "Context-sensitive action"
+  },
+  {
+    "query": "Can we interact based on what I'm looking at?",
+    "term": "Context-sensitive action"
+  },
+  {
+    "query": "Use contextual input for doors and loot",
+    "term": "Context-sensitive action"
+  },
+  {
+    "query": "Can we reuse the same button for different things?",
+    "term": "Context-sensitive action"
+  }
+]

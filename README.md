@@ -56,7 +56,7 @@ Closing the window keeps QuickVocab running. Open it again from the Dock or **Aa
 ## 📚 What it knows
 
 - **Interface parts:** buttons, toggles, sheets, breadcrumbs, toasts and more, in [`glossary/terms.json`](glossary/terms.json)
-- **2,700 technical terms** across 23 areas in [the glossary](glossary/concepts.json), including 1,181 game terms, 120 frontend terms, 132 backend terms and 172 AI and machine learning terms. These counts refer to this source tree. Check the changelog for the contents of a downloaded release.
+- **2,728 technical terms** across 23 areas in [the glossary](glossary/concepts.json), including 1,195 game terms, 123 frontend terms, 134 backend terms and 178 AI and machine learning terms. These counts refer to this source tree. Check the changelog for the contents of a downloaded release.
 
 Describe what happened in your own words. When several results match a single word, QuickVocab prefers a matching term or alias over a passing mention in an example.
 
@@ -83,6 +83,7 @@ Browse the examples and sources for [games](docs/game-vocabulary.md), [character
 
 Follow a [rescue from the ferry to the reward receipt](docs/passage-vocabulary.md) for examples of party controls, animation, web feedback, retries and checking AI answers against evidence.
 Learn to [read a frame profile](docs/render-vocabulary.md) to tell a visibility test from a GPU wait and see how games reconstruct detail in motion.
+Follow a [broken wall and a crowded shop menu](docs/street-vocabulary.md) to distinguish collision, navigation, tooltip placement, retry storms and tracking individual objects.
 Explore [queued rolls, steering and a busy harbor](docs/helm-vocabulary.md) for controller input, multiplayer pauses, shop icons and training a bot from demonstrations.
 
 If a result misses the point, add the phrasing to the matching concept and add a question under [tests](tests). See the [agent guide](skills/quickvocab/SKILL.md) for local text lookup.

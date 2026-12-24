@@ -202,7 +202,10 @@
    "retry the reward claim",
    "grant the reward once",
    "claim again after reconnect",
-   "award times out on reconnect"
+   "award times out on reconnect",
+   "spend the same coins twice",
+   "charge the player twice",
+   "apply the same purchase twice"
   ],
   "area": "backend",
   "what": "Repeating the same operation has the same intended effect as doing it once. Individual responses or log entries may still differ.",
@@ -635,7 +638,8 @@
    "own cooldown",
    "time between uses",
    "between two uses of a pet ability",
-   "wait before I can use it again"
+   "wait before I can use it again",
+   "how long a skill takes to recharge"
   ],
   "area": "gaming",
   "what": "The wait before an ability can be used again.",
@@ -937,7 +941,15 @@
   "aka": [
    "a*",
    "navmesh",
-   "nav mesh"
+   "nav mesh",
+   "find a way around",
+   "find their way around",
+   "plan a route around",
+   "walk around a blocked route",
+   "route around rubble",
+   "navigate the village",
+   "NPC pathfinding",
+   "street navigation for NPCs"
   ],
   "area": "gaming",
   "what": "Finding a route around obstacles.",
@@ -987,7 +999,10 @@
   "term": "Particle effect",
   "aka": [
    "particles",
-   "vfx"
+   "vfx",
+   "dust and chips",
+   "burst of brick dust",
+   "dust when the wall breaks"
   ],
   "area": "gaming",
   "what": "Many tiny sprites for fire, smoke or sparks.",
@@ -1125,7 +1140,12 @@
    "attack endlag",
    "post attack delay",
    "after I finish swinging",
-   "delay after attacking"
+   "delay after attacking",
+   "after the swing",
+   "move once I swing",
+   "recover from a swing",
+   "attack animation ends",
+   "after my attack"
   ],
   "area": "gaming",
   "what": "How long the attacker stays committed after the hit window.",
@@ -1208,7 +1228,14 @@
    "how long are we stunned",
    "before I can control my character",
    "how long a hit stops me moving",
-   "stunned for two seconds"
+   "stunned for two seconds",
+   "hit recovery",
+   "recover when I get hit",
+   "recover after being hit",
+   "recover from getting hit",
+   "act after taking a hit",
+   "disabled by the hit",
+   "act again after taking damage"
   ],
   "area": "gaming",
   "what": "Time after a hit when the victim cannot act.",
@@ -1489,7 +1516,13 @@
    "button lag",
    "delay after pressing",
    "slow to react to input",
-   "after I push the button"
+   "after I push the button",
+   "delay getting the shield up",
+   "press to display delay",
+   "input response timing",
+   "delay between input and response",
+   "time between pressing",
+   "delay from pressing a button to seeing movement"
   ],
   "area": "gaming",
   "what": "Time from pressing a control to seeing its response.",
@@ -1576,7 +1609,9 @@
    "scenery blocks",
    "tree blocks my view",
    "wall hides",
-   "blocking my view"
+   "blocking my view",
+   "debris blocks the camera",
+   "rubble hides the player"
   ],
   "area": "gaming",
   "what": "Something nearer the camera hides an important object.",
@@ -1764,7 +1799,13 @@
    "pick up key",
    "button to grab",
    "button to pick up",
-   "pickup button"
+   "pickup button",
+   "grab icon",
+   "show what I can pick up",
+   "show the item I'll grab",
+   "wrong item named in the loot prompt",
+   "loot prompt mismatch",
+   "prompt lies about the pickup"
   ],
   "area": "gaming",
   "what": "A button label that tells the player how to take a nearby item.",
@@ -1932,7 +1973,12 @@
    "compare gear",
    "expected stat change",
    "raise my damage",
-   "compare a new item with the old one"
+   "compare a new item with the old one",
+   "compare guard chances",
+   "guard chance before upgrading",
+   "guard chance before",
+   "guard chance preview",
+   "preview upgraded stats"
   ],
   "area": "gaming",
   "what": "A preview of how an item or choice would change your stats.",
@@ -3130,11 +3176,34 @@
   "term": "Input priority",
   "aka": [
    "action priority",
-   "competing inputs"
+   "competing inputs",
+   "which action wins",
+   "input arbitration",
+   "resolve conflicting actions",
+   "two actions bound to one control",
+   "prioritize a pickup",
+   "grab priority",
+   "interaction priority"
   ],
   "area": "gaming",
   "what": "The order used to resolve conflicting actions or simultaneous inputs.",
   "say": "Give dodge priority over a new attack if I press both at once."
+ },
+ {
+  "term": "Context-sensitive action",
+  "aka": [
+   "contextual action",
+   "contextual input",
+   "context sensitive button",
+   "key does different things",
+   "one button for several actions",
+   "one control does different things",
+   "interact with what's nearby",
+   "interact based on what I'm looking at"
+  ],
+  "area": "gaming",
+  "what": "A control whose action depends on the player's situation, such as taking a loose item or catching an incoming object.",
+  "say": "Use one button to pick up gear or pull a lever. Show which action is available."
  },
  {
   "term": "Input consumption",
@@ -3499,7 +3568,9 @@
   "term": "Frame data",
   "aka": [
    "move timing data",
-   "attack frame counts"
+   "attack frame counts",
+   "punch frame count",
+   "how many frames a move takes"
   ],
   "area": "gaming",
   "what": "Counts of frames spent starting, connecting and recovering from a move.",
@@ -4674,7 +4745,17 @@
   "aka": [
    "sweep test",
    "sphere cast",
-   "capsule cast"
+   "capsule cast",
+   "shape trace",
+   "sphere trace",
+   "box trace",
+   "capsule trace",
+   "swept contact",
+   "sweep the hitbox",
+   "sweep along the path",
+   "sweep between frames",
+   "check along the swing",
+   "between the old and new positions"
   ],
   "area": "gaming",
   "what": "Moving a shape along a path to find what it would hit.",
@@ -4704,7 +4785,12 @@
   "term": "Tunneling",
   "aka": [
    "passing through walls",
-   "bullets go through walls"
+   "bullets go through walls",
+   "clipping through a thin wall",
+   "fast object passes through a wall",
+   "passes right through a solid wall",
+   "misses collisions between frames",
+   "flies through the target"
   ],
   "area": "gaming",
   "what": "A fast object passes through a solid obstacle between physics updates.",
@@ -4764,7 +4850,10 @@
   "term": "Impulse",
   "aka": [
    "physics impulse",
-   "instant push"
+   "instant push",
+   "kick the pieces away",
+   "push fragments outward",
+   "launch debris on impact"
   ],
   "area": "gaming",
   "what": "A change in momentum delivered in a single event, such as a blast.",
@@ -4834,7 +4923,12 @@
   "term": "Physics sleeping",
   "aka": [
    "sleeping bodies",
-   "resting bodies"
+   "resting bodies",
+   "stop simulating resting objects",
+   "physics objects settle",
+   "let the rubble settle",
+   "settled fragments",
+   "stop simulating the rubble"
   ],
   "area": "gaming",
   "what": "Temporarily skipping simulation work for objects that have settled.",
@@ -5033,7 +5127,12 @@
   "term": "Nav link",
   "aka": [
    "off-mesh link",
-   "navigation link"
+   "navigation link",
+   "navmesh link",
+   "navigation proxy link",
+   "jump link",
+   "connect two walkable areas",
+   "NPCs jump across a gap"
   ],
   "area": "gaming",
   "what": "A special connection between walkable areas, such as a jump, ladder or doorway.",
@@ -5045,7 +5144,13 @@
    "obstacle avoidance",
    "crowd avoidance",
    "bunching up",
-   "avoid crowding"
+   "avoid crowding",
+   "steer around each other",
+   "villagers avoid each other",
+   "walk around a cart",
+   "go around a moving obstacle",
+   "swerve around pedestrians",
+   "avoid bumping into each other"
   ],
   "area": "gaming",
   "what": "Small course corrections that keep moving characters from bumping into one another.",
@@ -5089,7 +5194,12 @@
    "one enemy at a time",
    "limit simultaneous attackers",
    "simultaneous attacks",
-   "only two monsters attack"
+   "only two monsters attack",
+   "enemies all attack",
+   "enemies attack at once",
+   "one attacker at a time",
+   "take turns attacking",
+   "how many attackers at once"
   ],
   "area": "gaming",
   "what": "A limit on how many enemies can commit to an attack at the same time.",
@@ -6315,7 +6425,20 @@
    "animation notify",
    "anim notify",
    "trigger on a specific animation frame",
-   "specific frame of the attack"
+   "specific frame of the attack",
+   "animation events",
+   "anim notifies",
+   "animation notifies",
+   "animation triggers the hit",
+   "trigger the hit",
+   "sound on the contact frame",
+   "sound when the fist touches",
+   "trigger a sound on a frame",
+   "sound on an animation frame",
+   "play on a specific frame",
+   "trigger on contact frame",
+   "exact punch frame",
+   "sound at the right pose"
   ],
   "area": "gaming",
   "what": "A marker that triggers a sound, effect or action at a particular point in a clip.",
@@ -8199,7 +8322,12 @@
   "term": "Invisible wall",
   "aka": [
    "unseen barrier",
-   "invisible boundary"
+   "invisible boundary",
+   "invisible collision",
+   "still blocked after the wall disappears",
+   "solid wall is gone",
+   "ghost collision",
+   "invisible collisions"
   ],
   "area": "gaming",
   "what": "A collision barrier with no obvious visible surface.",
@@ -8263,7 +8391,12 @@
   "term": "Pacing",
   "aka": [
    "level rhythm",
-   "encounter pacing"
+   "encounter pacing",
+   "combat pacing",
+   "breather between fights",
+   "break between enemies",
+   "time to breathe between waves",
+   "quiet stretch after a fight"
   ],
   "area": "gaming",
   "what": "The order, intensity and spacing of activities during play.",
@@ -8644,7 +8777,10 @@
    "which button opens the shop",
    "which button to press",
    "talk button for the vendor",
-   "shop prompt"
+   "shop prompt",
+   "show the action I can use",
+   "button hint is wrong",
+   "changing action hint"
   ],
   "area": "gaming",
   "what": "A hint that changes to show which action is available in the current situation.",
@@ -11390,7 +11526,10 @@
    "double check with me",
    "get my confirmation",
    "before spending my coins",
-   "irreversible purchase"
+   "irreversible purchase",
+   "confirm an upgrade",
+   "confirm the upgrade",
+   "ask before spending coins"
   ],
   "area": "ui",
   "what": "A dialog asking you to approve an action before it happens.",
@@ -12032,7 +12171,14 @@
   "aka": [
    "master detail",
    "list and detail",
-   "preview pane"
+   "preview pane",
+   "list and preview",
+   "list with a preview",
+   "list detail layout",
+   "separate preview panel",
+   "list in one pane",
+   "preview on the right",
+   "details next to the list"
   ],
   "area": "ui",
   "what": "A panel showing details of the item selected in another pane.",
@@ -12045,7 +12191,10 @@
    "two panes",
    "split pane",
    "list on the left",
-   "details on the right"
+   "details on the right",
+   "list and preview side by side",
+   "separate panels",
+   "side by side panels"
   ],
   "area": "ui",
   "what": "A layout with two or more views visible beside one another.",
@@ -13103,7 +13252,20 @@
   "aka": [
    "zoom layout",
    "content rearrangement",
-   "horizontal scrolling"
+   "horizontal scrolling",
+   "without shrinking the text",
+   "fit without smaller text",
+   "rearrange without reducing type",
+   "preserve the text size",
+   "fit without shrinking",
+   "do not shrink the text",
+   "don't shrink the text",
+   "fit a narrower screen",
+   "rearrange the panels",
+   "fit the menu at different resolutions",
+   "reflowing rows",
+   "reflow the text",
+   "preserve the font size"
   ],
   "area": "accessibility",
   "what": "Content rearranges as space changes so it remains readable.",
@@ -13380,7 +13542,13 @@
   "aka": [
    "column grid",
    "grid system",
-   "alignment grid"
+   "alignment grid",
+   "separate the list",
+   "list preview and footer",
+   "separate layout regions",
+   "separate the list and preview",
+   "reserve space for the footer",
+   "separate footer row"
   ],
   "area": "design",
   "what": "A set of columns and guides for positioning page content.",
@@ -13391,7 +13559,10 @@
   "aka": [
    "column gap",
    "space between columns",
-   "grid gap"
+   "grid gap",
+   "space between rows",
+   "gap between rows",
+   "separation between columns"
   ],
   "area": "design",
   "what": "The gap separating adjacent columns or rows in a layout.",
@@ -15347,7 +15518,11 @@
    "setPointerCapture",
    "keep tracking drag",
    "keep receiving pointer events",
-   "pointer events outside the element"
+   "pointer events outside the element",
+   "keep dragging outside",
+   "drag past the edge",
+   "track a dragged card",
+   "drag outside the handle"
   ],
   "area": "frontend",
   "what": "Directing later pointer events to one element until capture ends.",
@@ -15639,7 +15814,11 @@
   "term": "Conditional request",
   "aka": [
    "if none match",
-   "only download if changed"
+   "only download if changed",
+   "If-Match",
+   "If-Match header",
+   "only update if the ETag matches",
+   "conditional update request"
   ],
   "area": "api",
   "what": "A request with a condition the server checks before acting on it.",
@@ -15917,7 +16096,11 @@
   "term": "Event-driven architecture",
   "aka": [
    "event driven",
-   "react to changes in other services"
+   "react to changes in other services",
+   "other services need to know",
+   "notify other services",
+   "react when data changes",
+   "tell the other services"
   ],
   "area": "backend",
   "what": "Services publish facts about what happened and others react to those events.",
@@ -15967,7 +16150,13 @@
   "term": "Transactional outbox",
   "aka": [
    "outbox pattern",
-   "save the event with the database change"
+   "save the event with the database change",
+   "save the event with the purchase",
+   "send after commit",
+   "publish after commit",
+   "queue after the database commits",
+   "store an event in the same transaction",
+   "save the change and the message together"
   ],
   "area": "backend",
   "what": "A table where outgoing events are stored in the same transaction as an update.",
@@ -16289,7 +16478,11 @@
   "term": "Retry jitter",
   "aka": [
    "random retry delay",
-   "spread retries out"
+   "spread retries out",
+   "delay retries randomly",
+   "randomize retry timing",
+   "random delay between retries",
+   "stagger the retries"
   ],
   "area": "backend",
   "what": "A random timing adjustment that keeps clients from trying again together.",
@@ -17178,7 +17371,12 @@
   "aka": [
    "optimistic concurrency",
    "version check before saving",
-   "avoid overwriting edits"
+   "avoid overwriting edits",
+   "only update if the version",
+   "version is still the same",
+   "record changed before saving",
+   "reject stale edits",
+   "only save if unchanged"
   ],
   "area": "database",
   "what": "Checking a record version before saving to detect edits made by another writer.",
@@ -22385,7 +22583,14 @@
    "grabbing loot",
    "grab the loot",
    "pick it up",
-   "picking up a weapon"
+   "picking up a weapon",
+   "cannot collect drops",
+   "ignores the pickup",
+   "can't grab loot",
+   "loot at my feet",
+   "grabbing a dropped item",
+   "pick up nearby armor",
+   "take the nearest drop"
   ],
   "area": "gaming",
   "what": "Acquiring an object in the world by touching it or pressing an interaction button.",
@@ -23078,7 +23283,13 @@
   "aka": [
    "reaction window",
    "input timing window",
-   "time to respond"
+   "time to respond",
+   "how long before I can react",
+   "how much time to react",
+   "time to react to the warning",
+   "reaction time allowed",
+   "response timing",
+   "chance to react"
   ],
   "area": "gaming",
   "what": "The interval during which a player can respond successfully to a cue.",
@@ -24900,7 +25111,9 @@
    "wider parry window",
    "window for a timed parry",
    "time my parry",
-   "easier parry timing"
+   "easier parry timing",
+   "when to press block",
+   "press block and still parry"
   ],
   "area": "gaming",
   "what": "The interval in which a defensive input can qualify for a parry.",
@@ -27727,7 +27940,9 @@
   "aka": [
    "pixel classification",
    "semantic segmentation",
-   "label each pixel"
+   "label each pixel",
+   "pixels belong to each category",
+   "classify each pixel"
   ],
   "area": "ai",
   "what": "Assigning labels or regions to individual pixels. Semantic segmentation gives each pixel a category.",
@@ -27981,7 +28196,10 @@
    "focus not hidden",
    "tab hides the next input",
    "field under a fixed menu",
-   "focus hidden behind fixed navigation"
+   "focus hidden behind fixed navigation",
+   "highlighted row hidden by the footer",
+   "keep the focused item visible",
+   "selected item behind the footer"
   ],
   "area": "accessibility",
   "what": "A control that gains keyboard focus must remain at least partly visible despite overlays added by the page.",
@@ -28085,7 +28303,15 @@
    "text spacing overrides",
    "lines overlap",
    "extra paragraph spacing",
-   "increase text spacing"
+   "increase text spacing",
+   "stop the lines overlapping",
+   "keep lines apart",
+   "letters running into each other",
+   "space the text apart",
+   "text overlapping",
+   "avoid text overlap",
+   "prevent text collisions",
+   "space lines without shrinking type"
   ],
   "area": "accessibility",
   "what": "The gaps between letters, words, lines and paragraphs. Users may increase these gaps to make text easier to read.",
@@ -29535,7 +29761,9 @@
    "enemy flinch animation",
    "react visibly",
    "different flinch",
-   "flinch from either side"
+   "flinch from either side",
+   "flinch animation",
+   "flinch without losing control"
   ],
   "area": "gaming",
   "what": "A visible movement in response to being struck, such as a flinch or recoil. A separate gameplay rule determines whether the target can still act.",
@@ -29748,7 +29976,12 @@
    "spot on the surface",
    "where the collision happened",
    "where the sword meets the shield",
-   "spot where weapons meet"
+   "spot where weapons meet",
+   "where the hammer lands",
+   "where the fist hits",
+   "where the blade touches",
+   "where did my hammer hit",
+   "where the hit connects"
   ],
   "area": "gaming",
   "what": "The position where a hit contacts a surface. For a swept shape, this point can differ from the center of the shape when it stops.",
@@ -30016,7 +30249,22 @@
    "on top of the words",
    "cursor hides the text",
    "selection arrow hides",
-   "pointer covers"
+   "pointer covers",
+   "covered by the tooltip",
+   "tooltip covers the last row",
+   "tooltip hides the last item",
+   "tooltip blocks the last option",
+   "last row is covered",
+   "help text covers",
+   "overlapping text",
+   "text overlap",
+   "prevent text overlap",
+   "words on top of each other",
+   "items overlap on small displays",
+   "popup blocks",
+   "covers the bottom row",
+   "help text overlaps the list",
+   "keep help text clear"
   ],
   "area": "ui",
   "what": "Two interface elements occupy some of the same space. One can obscure part of a sentence or control.",
@@ -30029,7 +30277,10 @@
    "text gets cut off",
    "bottoms of the letters",
    "last line is cut off",
-   "half a line of text"
+   "half a line of text",
+   "text cut off at the bottom",
+   "bottom line gets clipped",
+   "last item goes off screen"
   ],
   "area": "ui",
   "what": "A drawing boundary hides part of the text. It can cut through letters or hide a whole line.",
@@ -30137,7 +30388,9 @@
    "reposition the camera",
    "camera moves to avoid obstacles",
    "keep the player in sight",
-   "move around scenery"
+   "move around scenery",
+   "move the camera away from a wall",
+   "shift the camera around an obstacle"
   ],
   "area": "gaming",
   "what": "Adjusting a camera's position to restore a clear view of a target when an obstacle comes between them.",
@@ -30159,7 +30412,10 @@
    "see through buildings",
    "roof should disappear",
    "make the roof transparent",
-   "fade the roof"
+   "fade the roof",
+   "make the wall see through",
+   "fade anything in front of me",
+   "turn the obstacle transparent"
   ],
   "area": "gaming",
   "what": "Making an obstacle more transparent when it hides the target character from the camera. Its appearance returns to normal when the view clears.",
@@ -30878,7 +31134,16 @@
    "upgrading my gear",
    "upgrading my shield",
    "improving my armor",
-   "raise the item level"
+   "raise the item level",
+   "smith improves gear",
+   "balance my weapon",
+   "blacksmith upgrade",
+   "upgrade at the forge",
+   "reinforce my armor",
+   "upgrade my spear",
+   "improve my spear",
+   "upgrade at the smith",
+   "make my sword better"
   ],
   "area": "gaming",
   "what": "An improvement to a piece of gear the player already owns. It can raise a stat or unlock a new effect.",
@@ -30918,7 +31183,10 @@
    "odds with my shield up",
    "odds of a held block",
    "odds while holding up a shield",
-   "chance with my shield raised"
+   "chance with my shield raised",
+   "armor helps against bigger enemies",
+   "block bigger enemies",
+   "odds against large enemies"
   ],
   "area": "gaming",
   "what": "The probability that a character blocks an eligible hit. A separate rule sets how much damage a successful block stops.",
@@ -31614,5 +31882,478 @@
   "area": "gaming",
   "what": "The point a limb should reach when inverse kinematics poses it. A hand target can move with a handle while the elbow bends to follow.",
   "say": "Attach the hand target to the moving handle. Check both ends of its travel for gaps between the fingers and the grip."
+ },
+ {
+  "term": "Destructible environment",
+  "aka": [
+   "destructible environments",
+   "destructible scenery",
+   "breakable scenery",
+   "breakable wall",
+   "breakable walls",
+   "destructible walls",
+   "breakable objects",
+   "environmental destruction",
+   "smash through a wall",
+   "break down a wall",
+   "punch through a wall",
+   "punch through the brickwork",
+   "buildings fall apart",
+   "smash the scenery",
+   "break through the wall",
+   "smash through",
+   "destructible terrain",
+   "break off a section of wall",
+   "break the fence",
+   "collapsible structures",
+   "stone arch collapse"
+  ],
+  "area": "gaming",
+  "what": "Scenery that can break or change shape during play. If breaking a wall opens a route, the collision and navigation data need to reflect the gap.",
+  "say": "Let heavy hits punch through the brickwork. Open a shortcut through the wall once the bricks break loose."
+ },
+ {
+  "term": "Geometry Collection",
+  "aka": [
+   "geometry collections",
+   "Chaos Geometry Collection",
+   "Chaos destruction asset",
+   "destruction asset in Unreal",
+   "convert a mesh to a geometry collection"
+  ],
+  "area": "gaming",
+  "what": "An Unreal Engine asset that stores mesh pieces and their relationships for Chaos destruction. It can represent an intact object and its fractured parts.",
+  "say": "Turn the wall into a Geometry Collection so sections can come loose on impact."
+ },
+ {
+  "term": "Mesh fracturing",
+  "aka": [
+   "mesh fracture",
+   "fracture pattern",
+   "fracture a mesh",
+   "fracture the wall",
+   "split the mesh",
+   "break a model into pieces",
+   "cut into shards",
+   "smaller shards",
+   "prefractured mesh"
+  ],
+  "area": "gaming",
+  "what": "Dividing a 3D model into pieces that can separate. The fracture pattern determines the shape and size of the pieces.",
+  "say": "Fracture the brick wall along its joints so whole bricks break away from the mortar."
+ },
+ {
+  "term": "Fracture cluster",
+  "aka": [
+   "fracture clustering",
+   "geometry collection clusters",
+   "cluster the fragments",
+   "groups of broken pieces",
+   "chunks break apart in stages",
+   "whole wall falls apart",
+   "pieces stay together",
+   "hold the bricks together"
+  ],
+  "area": "gaming",
+  "what": "A group of fractured pieces that move as one until the group breaks apart. Clusters can contain smaller clusters.",
+  "say": "Keep the arch intact when the bricks below it break away. Split that section into smaller chunks on a second impact."
+ },
+ {
+  "term": "Debris",
+  "aka": [
+   "flying debris",
+   "moving fragments",
+   "flying fragments",
+   "loose bricks",
+   "flying rubble",
+   "rubble",
+   "scattered rubble",
+   "broken pieces",
+   "falling bricks",
+   "flying shards",
+   "chips of stone",
+   "pieces of stone flying",
+   "knock loose a few bricks",
+   "brick fragments",
+   "shards flying"
+  ],
+  "area": "gaming",
+  "what": "Pieces thrown into the air or scattered over the ground by a hit or collapse. Large chunks can use physics while tiny chips can be particles.",
+  "say": "Send shards flying away from the impact. Keep big chunks of masonry close to the broken wall."
+ },
+ {
+  "term": "Debris cleanup",
+  "aka": [
+   "debris removal",
+   "debris lifetime",
+   "remove on sleep",
+   "clear the rubble",
+   "remove loose fragments",
+   "pieces settle and disappear",
+   "old debris fades",
+   "clean up broken pieces",
+   "rubble disappears",
+   "fragments fade away",
+   "bricks fade away",
+   "clear away the broken pieces"
+  ],
+  "area": "gaming",
+  "what": "Retiring loose fragments to limit clutter and simulation cost. A game can remove pieces after they settle or after a time limit.",
+  "say": "Let small pieces settle and disappear. Keep larger rubble that still blocks the player."
+ },
+ {
+  "term": "Navigation mesh",
+  "aka": [
+   "walkable surface",
+   "walkable area",
+   "walkable polygons",
+   "walkable ground",
+   "where NPCs can walk",
+   "which surfaces are walkable",
+   "where they can walk",
+   "walkable street",
+   "bake navigation",
+   "pavement NPCs can walk on",
+   "surfaces pedestrians can walk on",
+   "walkable floor",
+   "marked as walkable"
+  ],
+  "area": "gaming",
+  "what": "A map of surfaces an agent can travel across, usually built from connected polygons. A pathfinder can search it for a route.",
+  "say": "Show which parts of the street villagers can walk on before and after the wall comes down."
+ },
+ {
+  "term": "NavMesh carving",
+  "aka": [
+   "navigation mesh carving",
+   "carve a hole in the navmesh",
+   "carving obstacle",
+   "navmesh obstacle",
+   "cut a hole in the navmesh",
+   "carve an obstacle",
+   "cut out a blocked area",
+   "obstacle carving"
+  ],
+  "area": "gaming",
+  "what": "Excluding the footprint of an obstacle from a navigation mesh so planned paths go around it. Removing the obstacle can restore the underlying walkable area.",
+  "say": "Carve the parked cart out of the walkable street so villagers plan a detour. Clear the cutout when the cart leaves."
+ },
+ {
+  "term": "Navigation mesh rebuild",
+  "aka": [
+   "navmesh rebuild",
+   "rebuild the navmesh",
+   "dynamic navmesh",
+   "runtime navigation generation",
+   "rebuild navigation tiles",
+   "update the navmesh",
+   "refresh the walkable area",
+   "walk through the gap",
+   "use the new opening",
+   "path through the opening",
+   "walk through the broken wall"
+  ],
+  "area": "gaming",
+  "what": "Regenerating navigation data from changed geometry. Engines with tiled meshes can rebuild the affected region while the rest stays in use.",
+  "say": "Update the walkable area when the wall breaks so NPCs can use the opening."
+ },
+ {
+  "term": "Path replanning",
+  "aka": [
+   "repathing",
+   "repath",
+   "replan the path",
+   "recalculate the path",
+   "recalculate the route",
+   "find another route",
+   "reroute NPCs",
+   "pick a new route",
+   "still taking the long way",
+   "still walking around",
+   "walking around the hole",
+   "route around a collapsed bridge",
+   "detour when a road closes"
+  ],
+  "area": "gaming",
+  "what": "Computing a new route when the goal, costs or available paths change. An agent can keep the same destination while switching routes.",
+  "say": "Recalculate the route when a door opens so villagers stop walking around the hole in the wall."
+ },
+ {
+  "term": "Time of impact",
+  "aka": [
+   "TOI",
+   "first contact time",
+   "when shapes first touch",
+   "when they first collide",
+   "first collision time",
+   "fraction of the sweep",
+   "hit time along a trace",
+   "how far along the sweep"
+  ],
+  "area": "gaming",
+  "what": "When two moving shapes first make contact along a tested motion. A sweep may report this as a fraction of the trip from start to end.",
+  "say": "Find the first contact during the punch and stop the glove at that fraction of its movement."
+ },
+ {
+  "term": "Glancing blow",
+  "aka": [
+   "glancing hit",
+   "glancing strike",
+   "glancing blows",
+   "grazing hit",
+   "a graze",
+   "barely grazes",
+   "just grazes",
+   "barely clips them",
+   "grazes the target",
+   "glance off the armor",
+   "glance",
+   "glances off",
+   "glance off a shield"
+  ],
+  "area": "gaming",
+  "what": "A hit that makes partial contact or counts as a weak strike and deals reduced damage. A game may decide this from contact, angle or a combat stat.",
+  "say": "Let a blade that barely grazes the target deal less damage than a direct hit."
+ },
+ {
+  "term": "Combat intensity",
+  "aka": [
+   "encounter intensity",
+   "encounter pressure",
+   "combat pressure",
+   "enemy pressure",
+   "pressure from enemies",
+   "too many threats at once",
+   "fight feels overwhelming",
+   "constant pressure in fights"
+  ],
+  "area": "gaming",
+  "what": "How demanding a fight is from moment to moment. The number of active threats, their timing and opportunities to recover all contribute.",
+  "say": "Reduce the pressure from enemies just after the player gets up. Leave room to react before the next rush."
+ },
+ {
+  "term": "Tooltip placement",
+  "aka": [
+   "tooltip position",
+   "flip the tooltip",
+   "move the tooltip",
+   "keep the tooltip on screen",
+   "position the help bubble",
+   "show the tooltip above",
+   "tooltip goes off screen",
+   "clearance from the tooltip",
+   "space around a tooltip",
+   "tooltip near the bottom row"
+  ],
+  "area": "ui",
+  "what": "Where a hint appears relative to its target and the available screen space. It can switch sides or shift to stay visible and clear of the control.",
+  "say": "Move the tooltip above the last row when there is no room below. Keep the current selection visible."
+ },
+ {
+  "term": "Scroll padding",
+  "aka": [
+   "scroll-padding-bottom",
+   "scroll-padding-top",
+   "scroll past a fixed header",
+   "scroll clear of the footer",
+   "scroll an item above the footer"
+  ],
+  "area": "css",
+  "what": "CSS insets that define the preferred visible region of a scroll container when scrolling to a target. They can reserve room for a fixed header or footer.",
+  "say": "Raise the bottom scroll padding so a focused row can scroll clear of the sticky footer."
+ },
+ {
+  "term": "pointer-events",
+  "aka": [
+   "pointer events none",
+   "click through a div",
+   "let clicks pass through",
+   "overlay intercepts clicks",
+   "transparent layer blocks clicks",
+   "ignore clicks on the element"
+  ],
+  "area": "css",
+  "what": "A CSS property that controls whether an element can be the target of a pointer action. Setting it to none lets hits reach an eligible element behind it.",
+  "say": "Ignore the decorative layer when deciding which button in the page receives the click."
+ },
+ {
+  "term": "elementFromPoint",
+  "aka": [
+   "document elementFromPoint",
+   "DOM hit testing",
+   "element under the cursor",
+   "what is under the pointer",
+   "under the mouse",
+   "element at these coordinates",
+   "element under the mouse",
+   "topmost element",
+   "top element at a screen point"
+  ],
+  "area": "frontend",
+  "what": "A browser method that finds the topmost eligible element at a pair of viewport coordinates. It can return null outside the viewport.",
+  "say": "Find which element sits under the mouse when the drag ends."
+ },
+ {
+  "term": "animationend event",
+  "aka": [
+   "animationend",
+   "CSS animation finishes",
+   "CSS animation ends",
+   "end of a CSS animation",
+   "listen for animation completion",
+   "when the CSS animation is done"
+  ],
+  "area": "frontend",
+  "what": "A browser event fired when a CSS animation completes. Removing the animation or the element before it finishes can prevent the event.",
+  "say": "When the CSS animation finishes, remove the sparkle from the item row."
+ },
+ {
+  "term": "transitionend event",
+  "aka": [
+   "transitionend",
+   "CSS transition ends",
+   "CSS transition finishes",
+   "fade transition to end",
+   "when the fade finishes",
+   "after the transition completes",
+   "wait for the fade"
+  ],
+  "area": "frontend",
+  "what": "A browser event fired when a CSS property finishes transitioning. A canceled transition does not fire it.",
+  "say": "Wait for the opacity transition to finish before removing the panel. Handle reduced motion when no transition runs."
+ },
+ {
+  "term": "Retry storm",
+  "aka": [
+   "retry flood",
+   "retry avalanche",
+   "too many retries",
+   "all clients retry at once",
+   "everyone retries at once",
+   "retries overload the server",
+   "retries overwhelm the service",
+   "flood of retry requests",
+   "hammered with retries"
+  ],
+  "area": "backend",
+  "what": "A surge of retries that adds so much load to a struggling service that it slows recovery or causes more failures.",
+  "say": "Measure how many requests are retries when a dependency goes down. Back off and spread out the next attempts."
+ },
+ {
+  "term": "Dual write",
+  "aka": [
+   "dual writes",
+   "dual write problem",
+   "writing to two systems",
+   "database and queue out of sync",
+   "saved but the event failed",
+   "saved but no message",
+   "database commits but publishing fails"
+  ],
+  "area": "backend",
+  "what": "One operation writes to two destinations, such as a database and a message broker. If only one write succeeds, they can disagree.",
+  "say": "Test what happens if the order saves but publishing the event fails."
+ },
+ {
+  "term": "Object tracking",
+  "aka": [
+   "video object tracking",
+   "multiple object tracking",
+   "multi object tracker",
+   "same object across frames",
+   "same moving object",
+   "keep the same ID",
+   "track objects in a video",
+   "identity across frames",
+   "follow a detected object"
+  ],
+  "area": "ai",
+  "what": "Associating an object across video frames so it keeps an identity as it moves. A tracker can lose that identity when objects cross or disappear.",
+  "say": "Track each moving cart through the video and check whether its ID changes when it passes behind a pillar."
+ },
+ {
+  "term": "Instance segmentation",
+  "aka": [
+   "instance masks",
+   "each object its own mask",
+   "one mask per object",
+   "separate masks",
+   "tell individual objects apart",
+   "separate objects of the same class",
+   "mask each person",
+   "separate individual people",
+   "one mask per person",
+   "individual masks for objects",
+   "different pixel mask",
+   "separate mask for each object"
+  ],
+  "area": "ai",
+  "what": "Predicting a separate pixel mask for each object, including multiple objects of the same class.",
+  "say": "In one photo, separate individual people standing next to each other. Give each person a distinct mask."
+ },
+ {
+  "term": "Intersection over union",
+  "aka": [
+   "IoU",
+   "Jaccard index",
+   "bounding box overlap",
+   "boxes overlap",
+   "overlap of two masks",
+   "predicted and actual boxes",
+   "overlap of a prediction",
+   "overlap score",
+   "overlap with ground truth"
+  ],
+  "area": "ai",
+  "what": "A measure of overlap between two regions. Divide the area they share by the total area covered by either region, counting shared area once.",
+  "say": "Score the overlap of the predicted box and the annotated box. Report the ratio for each detection."
+ },
+ {
+  "term": "Non-maximum suppression",
+  "aka": [
+   "NMS",
+   "remove duplicate bounding boxes",
+   "remove duplicate detections",
+   "too many boxes on one object",
+   "filter overlapping boxes",
+   "duplicate boxes around the same object",
+   "repeated detections of the same object"
+  ],
+  "area": "ai",
+  "what": "A way to filter duplicate detections by keeping a high-scoring box and discarding lower-scoring boxes that overlap it beyond a threshold, then repeating.",
+  "say": "Remove duplicate boxes around the same villager. Check that two villagers standing close together keep separate boxes."
+ },
+ {
+  "term": "Action masking",
+  "aka": [
+   "invalid action masking",
+   "action mask",
+   "mask invalid actions",
+   "exclude impossible moves",
+   "hide illegal moves",
+   "only choose valid actions",
+   "moves the bot cannot perform",
+   "prevent invalid actions",
+   "exclude impossible actions",
+   "mask out unavailable moves"
+  ],
+  "area": "ai",
+  "what": "Restricting which actions a learning agent can select in the current state. A mask can rule out impossible moves before the agent chooses.",
+  "say": "When the ladder is gone, prevent the bot from choosing the climb action."
+ },
+ {
+  "term": "Reward shaping",
+  "aka": [
+   "shaping reward",
+   "shaped reward",
+   "intermediate rewards",
+   "reward for progress",
+   "reward the bot for getting closer",
+   "points for moving closer",
+   "partial reward along the way"
+  ],
+  "area": "ai",
+  "what": "Adding learning feedback such as a reward for progress toward a goal. A poorly chosen extra reward can change which behavior earns the best return.",
+  "say": "Reward the bot for getting closer to the exit. Test whether it actually leaves instead of collecting points by circling."
  }
 ]
