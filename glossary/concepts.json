@@ -720,7 +720,9 @@
  {
   "term": "Minimap",
   "aka": [
-   "mini map"
+   "mini map",
+   "map in the corner",
+   "little map in the corner"
   ],
   "area": "gaming",
   "what": "A small overview map in the corner.",
@@ -1145,7 +1147,14 @@
    "save my tap",
    "pressed a little early",
    "remember an early press",
-   "remember the button"
+   "remember the button",
+   "buffered roll",
+   "queued roll",
+   "queue a roll",
+   "store a roll",
+   "roll during recovery",
+   "roll is already queued",
+   "remember that press"
   ],
   "area": "gaming",
   "what": "A short period when an early button press waits until the action becomes legal.",
@@ -1688,7 +1697,10 @@
   "aka": [
    "rng seed",
    "run seed",
-   "seeded run"
+   "seeded run",
+   "same seed",
+   "repeat the random rolls",
+   "same random sequence"
   ],
   "area": "gaming",
   "what": "A starting value that can reproduce the same random choices.",
@@ -2801,7 +2813,10 @@
   "aka": [
    "analog deadzone",
    "controller dead zone",
-   "thumbstick dead zone"
+   "thumbstick dead zone",
+   "ignore small stick movements",
+   "ignore tiny stick movement",
+   "ignore tiny movements near center"
   ],
   "area": "gaming",
   "what": "The area around the center where small stick movements are ignored.",
@@ -2811,7 +2826,9 @@
   "term": "Stick drift",
   "aka": [
    "controller drift",
-   "camera moves by itself"
+   "camera moves by itself",
+   "stick moves on its own",
+   "moves after I let go of the stick"
   ],
   "area": "gaming",
   "what": "A stick reports movement even when you let go of it.",
@@ -3130,7 +3147,18 @@
    "also buys",
    "opening the shop buys something",
    "accidental purchase on opening",
-   "one press does two things"
+   "one press does two things",
+   "consume a queued action",
+   "use the same input twice",
+   "same press twice",
+   "two rolls from one press",
+   "one press two rolls",
+   "two rolls",
+   "second roll",
+   "I already tapped",
+   "roll twice",
+   "same dodge twice",
+   "already used that press"
   ],
   "area": "gaming",
   "what": "A control event is marked handled so another system cannot act on the same press.",
@@ -3405,7 +3433,12 @@
    "jump and roll",
    "roll around",
    "roll away",
-   "roll to avoid a hit"
+   "roll to avoid a hit",
+   "roll now",
+   "roll immediately",
+   "dodge right away",
+   "roll to the side",
+   "forward roll"
   ],
   "area": "gaming",
   "what": "A rolling move used to evade danger or change position.",
@@ -6142,7 +6175,16 @@
   "term": "Idle animation",
   "aka": [
    "idle pose",
-   "idle loop"
+   "idle loop",
+   "idle movement",
+   "standing animation",
+   "shopkeepers stand still",
+   "stand like statues",
+   "look like mannequins",
+   "fidget while waiting",
+   "merchant fidgets",
+   "merchants look around",
+   "move a little while waiting"
   ],
   "area": "gaming",
   "what": "What a character does while standing still without player input.",
@@ -9992,7 +10034,10 @@
   "term": "Input history",
   "aka": [
    "input display",
-   "button log"
+   "button log",
+   "recent button presses",
+   "which buttons I pressed",
+   "log every input"
   ],
   "area": "gaming",
   "what": "A record of recent controls and when the game received them.",
@@ -10012,7 +10057,12 @@
   "term": "Deterministic replay",
   "aka": [
    "input replay",
-   "replay test"
+   "replay test",
+   "repeat a recorded fight",
+   "replay the same inputs",
+   "play back my inputs",
+   "same result on replay",
+   "run the same inputs"
   ],
   "area": "gaming",
   "what": "Recreating a session by running the same inputs from the same starting state.",
@@ -15985,7 +16035,13 @@
    "confirm a message was handled",
    "consumer acknowledgement",
    "finished processing a message",
-   "mark a message handled"
+   "mark a message handled",
+   "confirm a delivery",
+   "confirm the worker received it",
+   "worker got the message",
+   "confirms it got the message",
+   "tell the queue it finished",
+   "worker is done"
   ],
   "area": "backend",
   "what": "A signal telling a broker that a delivery has been received or processed.",
@@ -23065,7 +23121,15 @@
   "aka": [
    "automatic pause",
    "pause on focus loss",
-   "pause on alt tab"
+   "pause on alt tab",
+   "pause when the host loses focus",
+   "host loses focus",
+   "host tabs out",
+   "pause on losing focus",
+   "pause if I switch windows",
+   "alt tabbed",
+   "paused when I switched windows",
+   "tab out of the match"
   ],
   "area": "gaming",
   "what": "The game pauses on its own in response to an event such as losing window focus.",
@@ -25433,7 +25497,10 @@
    "stun when blocking",
    "leave me stunned",
    "stumble on a failed parry",
-   "stunned if my parry fails"
+   "stunned if my parry fails",
+   "stun me half the time",
+   "held guard stuns me",
+   "my own block stuns me"
   ],
   "area": "gaming",
   "what": "A temporary loss of control that a character's own move can inflict on them.",
@@ -25893,7 +25960,9 @@
    "switch tabs",
    "different browser tab",
    "stop polling in the background",
-   "tab goes into the background"
+   "tab goes into the background",
+   "pause polling in hidden tabs",
+   "tab is no longer visible"
   ],
   "area": "frontend",
   "what": "A way for a page to tell when it becomes hidden or visible, such as when someone switches tabs.",
@@ -26250,7 +26319,12 @@
    "same queue message twice",
    "duplicate event",
    "avoid repeating the update",
-   "process a reward event once"
+   "process a reward event once",
+   "same event delivered twice",
+   "worker processes a message twice",
+   "same job twice",
+   "same job run twice",
+   "queue sent the job twice"
   ],
   "area": "backend",
   "what": "A message handler designed so processing a repeated delivery has the same intended effect as processing it once.",
@@ -26277,7 +26351,12 @@
    "message group",
    "events in order",
    "events in sequence",
-   "arrive in sequence"
+   "arrive in sequence",
+   "commands arrive in the wrong order",
+   "messages arrive out of order",
+   "events out of order",
+   "old messages arrive after new ones",
+   "keep commands in order"
   ],
   "area": "backend",
   "what": "An ordering guarantee within a defined scope, such as messages for a single account, while other groups can run independently.",
@@ -26290,7 +26369,11 @@
    "broker confirms receipt",
    "publish confirmation",
    "queue accepted the message",
-   "broker receipt"
+   "broker receipt",
+   "broker got the message",
+   "broker got it",
+   "confirm the broker received it",
+   "tell the sender it arrived"
   ],
   "area": "backend",
   "what": "A broker response telling a sender that it has accepted responsibility for a published message under the configured guarantees.",
@@ -26921,7 +27004,11 @@
    "calibrated probabilities",
    "confidence matches accuracy",
    "reliable confidence scores",
-   "confidence versus observed frequency"
+   "confidence versus observed frequency",
+   "confidence matches how often it is right",
+   "predicted chance matches actual outcomes",
+   "how often a prediction is right",
+   "confidence versus actual accuracy"
   ],
   "area": "ai",
   "what": "How closely predicted probabilities match observed frequencies among similar predictions.",
@@ -30789,7 +30876,14 @@
    "chance of blocking",
    "block more often",
    "blocking more likely",
-   "more likely to block"
+   "more likely to block",
+   "held block chance",
+   "shield block chance",
+   "shield held",
+   "odds with my shield up",
+   "odds of a held block",
+   "odds while holding up a shield",
+   "chance with my shield raised"
   ],
   "area": "gaming",
   "what": "The probability that a character blocks an eligible hit. A separate rule sets how much damage a successful block stops.",
@@ -30941,7 +31035,10 @@
    "moving floor",
    "moving ramp",
    "ride a platform",
-   "move with the elevator"
+   "move with the elevator",
+   "ride the platform",
+   "stand on a moving platform",
+   "ride the float"
   ],
   "area": "gaming",
   "what": "A surface that carries a character as it moves, such as an elevator or the deck of a ferry.",
@@ -31011,5 +31108,332 @@
   "area": "ai",
   "what": "How much of a generated answer is backed up by the supplied evidence. Even a well-supported answer can be wrong if its sources are wrong.",
   "say": "Check whether the statements in the generated text actually match the cited notes. Flag “the door opened” if the retrieved passages only mention turning the handle."
+ },
+ {
+  "term": "Input snapshot",
+  "aka": [
+   "input state snapshot",
+   "input sample",
+   "stick direction on press",
+   "direction I pressed",
+   "direction when I tapped",
+   "save the stick direction",
+   "remember which way I pushed",
+   "direction before the roll",
+   "saved roll direction",
+   "original roll direction",
+   "roll goes the wrong way"
+  ],
+  "area": "gaming",
+  "what": "The state of buttons or axes captured at one moment. A queued move can keep this reading even if the player lets go before the move starts.",
+  "say": "When a guest taps roll, keep the stick direction from that tick with the roll request. Try centering the stick and then pushing the opposite way during recovery."
+ },
+ {
+  "term": "Stick center",
+  "aka": [
+   "stick centre",
+   "neutral stick",
+   "stick neutral",
+   "thumbstick at rest",
+   "stick returns to neutral",
+   "stick in the middle",
+   "center the stick",
+   "stick springs back",
+   "stick snapped back"
+  ],
+  "area": "gaming",
+  "what": "The resting position of a thumbstick. A centered stick asks for no direction, although its raw readings can vary slightly around zero.",
+  "say": "Return the stick to neutral before the roll begins. Check whether the game uses the saved direction or the current one."
+ },
+ {
+  "term": "Multiplayer pause",
+  "aka": [
+   "shared pause",
+   "synchronized pause",
+   "pause for all players",
+   "everyone should pause",
+   "pause for everyone",
+   "pause the whole match",
+   "pause the fight for everyone",
+   "pause the match",
+   "freeze the match",
+   "stop the game for everyone"
+  ],
+  "area": "gaming",
+  "what": "A pause that suspends the shared simulation for the players in a session. Enemies might keep moving if a player only opens a local pause menu.",
+  "say": "When the host pauses the fight, freeze movement and timers for everyone. Verify the host and guest resume from the same tick."
+ },
+ {
+  "term": "Simulation determinism",
+  "aka": [
+   "deterministic simulation",
+   "deterministic combat",
+   "repeatable fight",
+   "same fight every time",
+   "same battle twice",
+   "repeatable combat",
+   "reproduce a fight",
+   "exactly repeatable"
+  ],
+  "area": "gaming",
+  "what": "A simulation produces the same state changes given the same initial state, rules and sequence of inputs. This includes any random generator state.",
+  "say": "Run a fight twice with the same inputs on the same ticks. Compare health and positions after each tick and report the first difference."
+ },
+ {
+  "term": "Boat wake",
+  "aka": [
+   "ship wake",
+   "wake trail",
+   "wake behind the boat",
+   "waves behind the ship",
+   "foam trail",
+   "steer by the wake",
+   "wake behind the ship"
+  ],
+  "area": "gaming",
+  "what": "The disturbance a moving vessel leaves in the water. A trail of waves or foam can show the path it actually took, even if the hull is pointing elsewhere.",
+  "say": "Use the wake to steer a sinking ship. Curve the foam along the recent track and let older ripples fade as the boat slows down."
+ },
+ {
+  "term": "Stern-first docking",
+  "aka": [
+   "stern-to docking",
+   "stern-to mooring",
+   "dock stern first",
+   "back into the berth",
+   "reverse into the dock",
+   "back the boat into the dock",
+   "dock backwards",
+   "back the ship in",
+   "back the ferry up",
+   "reverse into a slip"
+  ],
+  "area": "gaming",
+  "what": "Bringing a vessel to a dock with its rear end, the stern, approaching first. A docking challenge can check direction of travel, alignment and speed separately.",
+  "say": "Count a slow backwards approach between the posts. Reject a bow-first arrival and a boat turning in place beside the dock."
+ },
+ {
+  "term": "Position history",
+  "aka": [
+   "previous positions",
+   "recent positions",
+   "past positions",
+   "position samples",
+   "where the platform was",
+   "last few locations"
+  ],
+  "area": "gaming",
+  "what": "A time-ordered record of where an object has been. Sampling at known intervals lets a game show earlier locations or reconstruct a path.",
+  "say": "Store the last three places the platform visited. Draw one footprint at each stop and let me step on each footprint once."
+ },
+ {
+  "term": "Crowd density",
+  "aka": [
+   "pedestrian density",
+   "street crowds",
+   "foot traffic",
+   "empty streets",
+   "town looks empty",
+   "streets feel empty",
+   "town feel alive",
+   "deserted streets",
+   "streets are deserted",
+   "people milling about",
+   "more people walking",
+   "more people on the streets"
+  ],
+  "area": "gaming",
+  "what": "How many people occupy a given area. The same town can feel busy in the market and quiet in its side streets.",
+  "say": "Add people between the buildings while stores are open. Compare foot traffic at the gates and the square and keep doorways passable."
+ },
+ {
+  "term": "NPC schedule",
+  "aka": [
+   "NPC routine",
+   "daily routine",
+   "villager schedule",
+   "villagers follow a routine",
+   "villager routine",
+   "walk to work",
+   "walking to work",
+   "come home at night",
+   "go about their day"
+  ],
+  "area": "gaming",
+  "what": "A plan for where a computer-controlled character goes and what they do at different times. Pathfinding handles getting there.",
+  "say": "Have townspeople leave home in the morning, walk to work and return at dusk. Check where each shopkeeper is after loading the town at noon."
+ },
+ {
+  "term": "Map icon",
+  "aka": [
+   "minimap icon",
+   "shop icons",
+   "shop marker",
+   "store icon",
+   "icons for shops",
+   "icons for each store",
+   "shop symbols",
+   "point of interest icon",
+   "POI marker",
+   "which shop is which"
+  ],
+  "area": "gaming",
+  "what": "A symbol that identifies a place or object on a map. Its shape can tell players what service a location offers.",
+  "say": "Use a different minimap icon for each shop. Show an anvil for the blacksmith and a loaf for the bakery. Check both at the smallest size without color."
+ },
+ {
+  "term": "Map legend",
+  "aka": [
+   "map key",
+   "key to the symbols",
+   "map symbols mean",
+   "what the map icons mean",
+   "pictures on the map",
+   "explain the symbols on the map"
+  ],
+  "area": "ui",
+  "what": "A guide explaining the symbols, colors or line styles used on a map.",
+  "say": "Put a map legend next to the map. Pair each shop symbol with its meaning and show which line marks a ferry route."
+ },
+ {
+  "term": "Window blur",
+  "aka": [
+   "window blur event",
+   "window focus loss",
+   "switch browser windows",
+   "window loses focus",
+   "browser loses focus",
+   "when I click outside the browser",
+   "unfocused window",
+   "window.onblur",
+   "tab away from the browser"
+  ],
+  "area": "frontend",
+  "what": "A browser event fired when the window loses focus. A page can remain visible while its window is unfocused.",
+  "say": "Clear held arrow keys when the browser window loses focus. Make sure the character stays stopped after I click back into the game."
+ },
+ {
+  "term": "KeyboardEvent.repeat",
+  "aka": [
+   "keyboard repeat flag",
+   "repeated keydown",
+   "key auto-repeat",
+   "ignore held keys",
+   "key keeps firing",
+   "held key repeats",
+   "ignore repeated Enter presses"
+  ],
+  "area": "frontend",
+  "what": "A browser event property that indicates whether a held key is automatically repeating. Code can use it to distinguish repeated keydown events from the first press.",
+  "say": "Ignore repeated keydown events for the pause shortcut. Open the menu only once per physical keystroke."
+ },
+ {
+  "term": "Gamepad API",
+  "aka": [
+   "browser gamepad",
+   "navigator.getGamepads",
+   "controller in the browser",
+   "gamepad in a web page",
+   "read controller buttons",
+   "controller in JavaScript",
+   "gamepadconnected"
+  ],
+  "area": "frontend",
+  "what": "A browser interface for detecting game controllers and reading their buttons and axes.",
+  "say": "List the connected controllers on the web page. Display the left stick and clear its last value when the controller disconnects."
+ },
+ {
+  "term": "Message deduplication",
+  "aka": [
+   "duplicate message detection",
+   "filter duplicate messages",
+   "ignore duplicate commands",
+   "same message twice",
+   "same command twice",
+   "same move twice",
+   "suppress repeated deliveries"
+  ],
+  "area": "backend",
+  "what": "Recognizing repeated copies of the same message, often by ID, so a receiver can discard extras. The scope and retention period determine which repeats it can recognize.",
+  "say": "Send the same move twice with one command ID. Apply it once, then accept a second intentional move with a new ID."
+ },
+ {
+  "term": "Sequence number",
+  "aka": [
+   "message sequence number",
+   "sequence ID",
+   "packet sequence",
+   "command number",
+   "which packet is newer",
+   "number each update",
+   "ignore older updates",
+   "late updates",
+   "updates that arrive late"
+  ],
+  "area": "backend",
+  "what": "A number marking a message’s position in an ordered stream. A receiver can compare numbers within the same stream to detect gaps or older arrivals.",
+  "say": "Number each position update per player. Deliver update 12 before update 11 and check that the older position never overwrites the newer one."
+ },
+ {
+  "term": "Training reproducibility",
+  "aka": [
+   "reproducible training",
+   "repeat the training run",
+   "same training results",
+   "identical results when training",
+   "train the model twice",
+   "recreate a model run",
+   "inconsistent training results",
+   "different results when I retrain a model"
+  ],
+  "area": "ai",
+  "what": "How reliably another training run can reproduce an earlier result under specified conditions. Data order, software, hardware and random choices can all matter.",
+  "say": "Train the model twice from the same starting weights and compare validation scores. Record the data order, seeds, hardware and library versions."
+ },
+ {
+  "term": "Token sampling",
+  "aka": [
+   "multinomial sampling",
+   "random token selection",
+   "sample the next token",
+   "token at random",
+   "different answers to the same prompt",
+   "same prompt gets different answers",
+   "different words every time",
+   "answers change each time"
+  ],
+  "area": "ai",
+  "what": "Choosing the next token by drawing from a probability distribution. Two generations can produce different wording from identical context.",
+  "say": "Compare sampled text with greedy decoding. Keep the input, version and stopping rules fixed."
+ },
+ {
+  "term": "Imitation learning",
+  "aka": [
+   "learning from demonstrations",
+   "learn from watching",
+   "copy a human player",
+   "imitate the player",
+   "imitate how a human plays",
+   "train a bot by example",
+   "show the bot how",
+   "train a bot from recordings"
+  ],
+  "area": "ai",
+  "what": "Training an agent to reproduce behavior shown in demonstrations. The examples can show a whole task, such as steering and docking a boat.",
+  "say": "Teach a bot to steer by watching experienced players. Test how well it docks at unfamiliar piers."
+ },
+ {
+  "term": "Behavioral cloning",
+  "aka": [
+   "behavioural cloning",
+   "behavior cloning",
+   "predict the human action",
+   "copy steering inputs",
+   "copy the player’s controls",
+   "imitate how a human steers"
+  ],
+  "area": "ai",
+  "what": "A form of imitation learning that trains a model to predict the demonstrator’s action from the observed situation, using paired observations and actions.",
+  "say": "Pair each recorded view of the berth with the human steering input. Train the bot on those pairs and test how it recovers when it drifts off course."
  }
 ]

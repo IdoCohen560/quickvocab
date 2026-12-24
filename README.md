@@ -56,7 +56,7 @@ Closing the window keeps QuickVocab running. Open it again from the Dock or **Aa
 ## 📚 What it knows
 
 - **Interface parts:** buttons, toggles, sheets, breadcrumbs, toasts and more, in [`glossary/terms.json`](glossary/terms.json)
-- **2,671 technical terms** across 23 areas in [the glossary](glossary/concepts.json), including 1,162 game terms, 117 frontend terms, 130 backend terms and 168 AI and machine learning terms. These counts refer to this source tree. Check the changelog for the contents of a downloaded release.
+- **2,691 technical terms** across 23 areas in [the glossary](glossary/concepts.json), including 1,172 game terms, 120 frontend terms, 132 backend terms and 172 AI and machine learning terms. These counts refer to this source tree. Check the changelog for the contents of a downloaded release.
 
 Describe what happened in your own words. When several results match a single word, QuickVocab prefers a matching term or alias over a passing mention in an example.
 
@@ -75,11 +75,14 @@ Describe what happened in your own words. When several results match a single wo
 | My wallet says 1 coins | Pluralization |
 | Two things waiting on each other | Deadlock |
 | His feet skate across the deck when the ferry moves | Foot sliding |
+| The shopkeepers stand still like mannequins in town | Idle animation |
+| The server received the same move twice | Message deduplication |
 | How long does the server remember a retry key? | Idempotency window |
 
 Browse the examples and sources for [games](docs/game-vocabulary.md), [characters and shops](docs/character-vocabulary.md), [playtests and recordings](docs/playtest-vocabulary.md), [interfaces and design](docs/interface-vocabulary.md), [software](docs/software-vocabulary.md) and [questions across all 23 areas](docs/breadth-vocabulary.md). See also [motion and combat audio](docs/sound-vocabulary.md), [graft feedback and shop controls](docs/hud-vocabulary.md), [frontend, backend and machine learning](docs/stack-vocabulary.md), [service terminology](docs/precision-vocabulary.md), [the studio guide](docs/studio-vocabulary.md), [commonly confused terms](docs/distinctions-vocabulary.md), [everyday wording](docs/coverage-vocabulary.md), [gear upgrades and agent recall](docs/upgrade-vocabulary.md) and [audio, shop labels and model timing](docs/voice-vocabulary.md).
 
 Follow a [rescue from the ferry to the reward receipt](docs/passage-vocabulary.md) for examples of party controls, animation, web feedback, retries and checking AI answers against evidence.
+Explore [queued rolls, steering and a busy harbor](docs/helm-vocabulary.md) for controller input, multiplayer pauses, shop icons and training a bot from demonstrations.
 
 If a result misses the point, add the phrasing to the matching concept and add a question under [tests](tests). See the [agent guide](skills/quickvocab/SKILL.md) for local text lookup.
 

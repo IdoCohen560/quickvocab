@@ -1,0 +1,442 @@
+[
+  {
+    "query": "Roll now",
+    "term": "Dodge roll"
+  },
+  {
+    "query": "The guest says roll now after B is already queued",
+    "term": "Dodge roll"
+  },
+  {
+    "query": "The guest says roll now after B is already queued",
+    "term": "Input buffer"
+  },
+  {
+    "query": "Can I roll to the side while aiming?",
+    "term": "Dodge roll"
+  },
+  {
+    "query": "I tapped roll during recovery. Save that press until I can move.",
+    "term": "Input buffer"
+  },
+  {
+    "query": "The guest presses B for a roll during recovery",
+    "term": "Input buffer"
+  },
+  {
+    "query": "The guest wants to queue a roll during an attack",
+    "term": "Input buffer"
+  },
+  {
+    "query": "My roll is already queued when I press another button",
+    "term": "Input buffer"
+  },
+  {
+    "query": "I already tapped B, don’t roll a second time",
+    "term": "Input consumption"
+  },
+  {
+    "query": "One button press gave me two rolls",
+    "term": "Input consumption"
+  },
+  {
+    "query": "I already pressed B, don’t roll twice",
+    "term": "Input consumption"
+  },
+  {
+    "query": "Don't use the same input twice after I open the menu",
+    "term": "Input consumption"
+  },
+  {
+    "query": "Only swing once per press, even if I hold the button",
+    "term": "Press trigger"
+  },
+  {
+    "query": "Show me which buttons I pressed before I got hit",
+    "term": "Input history"
+  },
+  {
+    "query": "Use the stick direction from when I pressed roll, even if I turn afterwards",
+    "term": "Input snapshot"
+  },
+  {
+    "query": "Remember which way I pushed when I tapped dodge",
+    "term": "Input snapshot"
+  },
+  {
+    "query": "The guest turned right, but I want the original direction I pressed",
+    "term": "Input snapshot"
+  },
+  {
+    "query": "Keep the direction when I tapped the button",
+    "term": "Input snapshot"
+  },
+  {
+    "query": "The stick returns to neutral before the roll",
+    "term": "Stick center"
+  },
+  {
+    "query": "Has the stick sprung back to the middle?",
+    "term": "Stick center"
+  },
+  {
+    "query": "Wait until I center the stick before moving again",
+    "term": "Stick center"
+  },
+  {
+    "query": "My character moves after I let go of the stick",
+    "term": "Stick drift"
+  },
+  {
+    "query": "Ignore tiny stick movement near the middle",
+    "term": "Stick deadzone"
+  },
+  {
+    "query": "The host loses focus and everyone should pause",
+    "term": "Auto-pause"
+  },
+  {
+    "query": "The host loses focus and everyone should pause",
+    "term": "Multiplayer pause"
+  },
+  {
+    "query": "Stop both players if the host clicks another window",
+    "term": "Auto-pause"
+  },
+  {
+    "query": "When the host tabs out, stop the fight",
+    "term": "Auto-pause"
+  },
+  {
+    "query": "The host should pause the fight for everyone",
+    "term": "Multiplayer pause"
+  },
+  {
+    "query": "Freeze the match for all players when someone loses a controller",
+    "term": "Multiplayer pause"
+  },
+  {
+    "query": "I opened the pause menu but enemies keep moving online",
+    "term": "Multiplayer pause"
+  },
+  {
+    "query": "The server decides whether a dodge is valid",
+    "term": "Server authority"
+  },
+  {
+    "query": "How do we reproduce a fight exactly?",
+    "term": "Simulation determinism"
+  },
+  {
+    "query": "I need the same fight every time from the same inputs",
+    "term": "Simulation determinism"
+  },
+  {
+    "query": "How do I make a fight exactly repeatable?",
+    "term": "Simulation determinism"
+  },
+  {
+    "query": "Can I get the exact same battle twice without recording it?",
+    "term": "Simulation determinism"
+  },
+  {
+    "query": "Replay the same inputs and compare everyone's health",
+    "term": "Deterministic replay"
+  },
+  {
+    "query": "Play back my inputs to repeat a recorded fight",
+    "term": "Deterministic replay"
+  },
+  {
+    "query": "Use the same seed to get the same random rolls again",
+    "term": "Random seed"
+  },
+  {
+    "query": "What are my odds with my shield up?",
+    "term": "Block chance"
+  },
+  {
+    "query": "How likely am I to stop a hit with my shield held?",
+    "term": "Block chance"
+  },
+  {
+    "query": "Show the odds when holding up a shield",
+    "term": "Block chance"
+  },
+  {
+    "query": "Show me the odds of a held block before I buy the shield",
+    "term": "Block chance"
+  },
+  {
+    "query": "My own block stuns me when the enemy is much bigger",
+    "term": "Self-stun"
+  },
+  {
+    "query": "Steer a sinking ship by its wake",
+    "term": "Boat wake"
+  },
+  {
+    "query": "I want to see ripples trailing my boat",
+    "term": "Boat wake"
+  },
+  {
+    "query": "Make the foam trail bend when the ship turns",
+    "term": "Boat wake"
+  },
+  {
+    "query": "Dock stern first",
+    "term": "Stern-first docking"
+  },
+  {
+    "query": "Can I back the boat into the dock?",
+    "term": "Stern-first docking"
+  },
+  {
+    "query": "Reverse the boat between the posts at the pier",
+    "term": "Stern-first docking"
+  },
+  {
+    "query": "Only accept the approach if the back of the ship goes in first",
+    "term": "Stern-first docking"
+  },
+  {
+    "query": "Show me where the platform was a few seconds ago",
+    "term": "Position history"
+  },
+  {
+    "query": "Keep the last three places the platform visited",
+    "term": "Position history"
+  },
+  {
+    "query": "Remember the player's previous positions for the trail",
+    "term": "Position history"
+  },
+  {
+    "query": "When I stand on a moving platform it should carry me",
+    "term": "Moving platform"
+  },
+  {
+    "query": "The town looks empty between the buildings even when stores are open. I want townspeople walking to work.",
+    "term": "Crowd density"
+  },
+  {
+    "query": "The town looks empty between the buildings even when stores are open. I want townspeople walking to work.",
+    "term": "NPC schedule"
+  },
+  {
+    "query": "The streets are deserted at lunchtime",
+    "term": "Crowd density"
+  },
+  {
+    "query": "Make the town feel alive when the market opens",
+    "term": "Crowd density"
+  },
+  {
+    "query": "Could we have more foot traffic by the gate?",
+    "term": "Crowd density"
+  },
+  {
+    "query": "Have people walk to work at sunrise",
+    "term": "NPC schedule"
+  },
+  {
+    "query": "The baker should leave home and open the shop every morning",
+    "term": "NPC schedule"
+  },
+  {
+    "query": "I'd like the villagers to come home at night",
+    "term": "NPC schedule"
+  },
+  {
+    "query": "The shopkeepers stand still like mannequins in town",
+    "term": "Idle animation"
+  },
+  {
+    "query": "Have the merchants look around while they wait",
+    "term": "Idle animation"
+  },
+  {
+    "query": "The guards stand like statues between fights",
+    "term": "Idle animation"
+  },
+  {
+    "query": "Give each shop a different symbol on the minimap",
+    "term": "Map icon"
+  },
+  {
+    "query": "I need unique icons for shops on the minimap",
+    "term": "Map icon"
+  },
+  {
+    "query": "Let me tell which shop is which on the map",
+    "term": "Map icon"
+  },
+  {
+    "query": "I need separate icons for each store",
+    "term": "Map icon"
+  },
+  {
+    "query": "Mark the smith with an anvil instead of the same store icon",
+    "term": "Map icon"
+  },
+  {
+    "query": "Put a little map in the corner so I can watch where I'm going",
+    "term": "Minimap"
+  },
+  {
+    "query": "What do the map symbols mean?",
+    "term": "Map legend"
+  },
+  {
+    "query": "I need a key to the symbols on this map",
+    "term": "Map legend"
+  },
+  {
+    "query": "Tell me what the map icons mean",
+    "term": "Map legend"
+  },
+  {
+    "query": "The browser window loses focus while I’m holding the arrow keys",
+    "term": "Window blur"
+  },
+  {
+    "query": "I click outside the browser and my keys stay down",
+    "term": "Window blur"
+  },
+  {
+    "query": "Can we detect focus loss when I switch windows?",
+    "term": "Window blur"
+  },
+  {
+    "query": "Stop polling when the tab isn't visible",
+    "term": "Page Visibility API"
+  },
+  {
+    "query": "The key keeps firing when I hold it down",
+    "term": "KeyboardEvent.repeat"
+  },
+  {
+    "query": "Ignore repeated keydown events in the browser",
+    "term": "KeyboardEvent.repeat"
+  },
+  {
+    "query": "How do I know if the browser is repeating a held key?",
+    "term": "KeyboardEvent.repeat"
+  },
+  {
+    "query": "How do I read a controller in JavaScript?",
+    "term": "Gamepad API"
+  },
+  {
+    "query": "Show both stick axes in the browser",
+    "term": "Gamepad API"
+  },
+  {
+    "query": "Can a web page read controller buttons?",
+    "term": "Gamepad API"
+  },
+  {
+    "query": "The server received the same move twice",
+    "term": "Message deduplication"
+  },
+  {
+    "query": "Ignore duplicate commands with the same ID",
+    "term": "Message deduplication"
+  },
+  {
+    "query": "Filter duplicate messages before they reach the worker",
+    "term": "Message deduplication"
+  },
+  {
+    "query": "How can I tell which packet is newer?",
+    "term": "Sequence number"
+  },
+  {
+    "query": "Ignore old updates that arrive late",
+    "term": "Sequence number"
+  },
+  {
+    "query": "We got command number 8 before command 7",
+    "term": "Sequence number"
+  },
+  {
+    "query": "Number each update so I can detect gaps",
+    "term": "Sequence number"
+  },
+  {
+    "query": "Commands arrive in the wrong order",
+    "term": "Message ordering"
+  },
+  {
+    "query": "Messages arrive out of order for the same account",
+    "term": "Message ordering"
+  },
+  {
+    "query": "Tell the sender when the broker got the message",
+    "term": "Publisher confirm"
+  },
+  {
+    "query": "Tell the queue the worker is done",
+    "term": "Message acknowledgment"
+  },
+  {
+    "query": "What if the worker processes a message twice?",
+    "term": "Idempotent consumer"
+  },
+  {
+    "query": "Why are my results different each time I retrain a model?",
+    "term": "Training reproducibility"
+  },
+  {
+    "query": "I train the model twice and get a different score",
+    "term": "Training reproducibility"
+  },
+  {
+    "query": "How can I repeat the training run on another machine?",
+    "term": "Training reproducibility"
+  },
+  {
+    "query": "What do I need to get the same training results again?",
+    "term": "Training reproducibility"
+  },
+  {
+    "query": "The model gave different answers to the same prompt",
+    "term": "Token sampling"
+  },
+  {
+    "query": "Why does the model use different words every time?",
+    "term": "Token sampling"
+  },
+  {
+    "query": "Pick the next token at random based on its probability",
+    "term": "Token sampling"
+  },
+  {
+    "query": "Teach a bot to play by watching experienced players",
+    "term": "Imitation learning"
+  },
+  {
+    "query": "How can I train a bot from recordings?",
+    "term": "Imitation learning"
+  },
+  {
+    "query": "Show the bot how to steer instead of writing a reward for each turn",
+    "term": "Imitation learning"
+  },
+  {
+    "query": "Train the bot to imitate how a human steers",
+    "term": "Behavioral cloning"
+  },
+  {
+    "query": "Learn which steering input goes with each image",
+    "term": "Behavioral cloning"
+  },
+  {
+    "query": "Predict the human action from a screenshot",
+    "term": "Behavioral cloning"
+  },
+  {
+    "query": "Do our confidence scores match how often the model is right?",
+    "term": "Probability calibration"
+  }
+]
